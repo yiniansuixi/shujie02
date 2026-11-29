@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "products": [
     {
       "id": "cuvis-joint",
@@ -3349,6 +3349,118 @@
       ]
     },
     {
+      "id": "hearo-cochlear",
+      "name": "HEARO 影像引导耳蜗手术机器人",
+      "brand": "CASCINATION / MED-EL",
+      "country": "瑞士 / 奥地利",
+      "dept": "耳鼻咽喉科",
+      "departments": [
+        "耳鼻咽喉科"
+      ],
+      "sub": [
+        "耳蜗植入"
+      ],
+      "date": "2020-05-01",
+      "event": "厂商公告 · 欧洲 CE 标志",
+      "kind": "手术机器人",
+      "toolType": "机器人平台",
+      "status": "已落地",
+      "principle": "术者在 OTOPLAN 依据 CT 规划个体化入路，系统将影像与患者位置配准。五轴机械臂沿经批准的轨迹钻出耳蜗植入通道，团队通过术中影像和神经监测复核，再由术者完成电极置入。",
+      "desc": "术者在 OTOPLAN 依据 CT 规划个体化入路，系统将影像与患者位置配准。五轴机械臂沿经批准的轨迹钻出耳蜗植入通道，团队通过术中影像和神经监测复核，再由术者完成电极置入。",
+      "pain": "传统耳蜗植入需建立足够的操作通道。HEARO 以影像规划与受监控的钻削建立窄通道，处理面神经和鼓索神经邻近入路问题。对影像、配准和安全复核有额外要求。",
+      "detail": "MED-EL 于 2020 年 5 月 1 日披露 HEARO 获 CE 标志。厂商记录比利时安特卫普在 2018 年 12 月完成一例 HEARO 手术，维也纳医科大学称自 2021 年秋在奥地利开展临床使用。2021 年论文已把 HEARO 描述为商业可得，但公开资料未给出能确认的首次商业发布日期，因此未填写 releaseDate。基础工作流是机器人建通道、术者完成电极进给。2024 年发表的 HEARO 联用电动进给设备报告为单例，适用配置需单独核对。",
+      "features": [
+        "CT 与 OTOPLAN 个体化规划",
+        "五轴机械臂",
+        "光学跟踪",
+        "术中影像与面神经监测"
+      ],
+      "images": [
+        "assets/products/hearo-platform-hermann.jpg"
+      ],
+      "imageSources": [
+        "https://www.frontiersin.org/journals/surgery/articles/10.3389/fsurg.2021.742147/full#F4"
+      ],
+      "imageCaptions": [
+        "Hermann 等，Frontiers in Surgery（2021），图 4。HEARO 五轴机械臂、光学相机、导航设备与标本摆位的实物照片，右侧展示实验刀具及标本加工。图为离体实验改型，保留出版原图。"
+      ],
+      "imageLicenses": [
+        {
+          "label": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "source": "https://www.medel.com/press-room/press-details/2020/05/01/hearo-receives-ce-mark",
+      "feedback": [
+        {
+          "angle": "欧洲 / 厂商原文",
+          "tone": "CE 标志",
+          "text": "2020 年 5 月公告披露 CE 标志及欧洲临床研究计划。该公告未给出商业首发日期。",
+          "url": "https://www.medel.com/press-room/press-details/2020/05/01/hearo-receives-ce-mark"
+        },
+        {
+          "angle": "奥地利 / 维也纳医科大学",
+          "tone": "临床工作流",
+          "text": "医院说明术前高分辨率 CT 用于判断是否有适当入路，术中移动 CT 和面神经监测用于复核。医院自 2021 年秋开展临床应用。",
+          "url": "https://hno.meduniwien.ac.at/ueber-uns/news/news/hearo/"
+        },
+        {
+          "angle": "临床研究 / 比利时早期前瞻性系列",
+          "tone": "完成率及转换",
+          "text": "25 名入选患者中 22 名完成 HEARO 流程。两例因术中复核报告不可用、一例因复核不满足安全条件，改为常规方式。研究未设置同期对照，不能据此确定长期听力优势或总体手术耗时。",
+          "url": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2022.804507/full"
+        },
+        {
+          "angle": "临床研究 / HEARO 联用电动进给",
+          "tone": "单病例补充",
+          "text": "2024 年论文报告另接电动进给器实现电极进给的病例。该配置与早期研究的术者手动进给流程分别记录。",
+          "url": "https://doi.org/10.1016/j.amjoto.2024.104360"
+        },
+        {
+          "angle": "同行评审 / 既往供应节点",
+          "tone": "商业可得",
+          "text": "2021 年离体研究把使用的 HEARO 底层平台描述为商业可得，未披露首次销售时间，且该研究导线槽为改型用途。",
+          "url": "https://www.frontiersin.org/journals/surgery/articles/10.3389/fsurg.2021.742147/full"
+        }
+      ],
+      "workflow": {
+        "title": "HEARO 辅助建立耳蜗植入通道",
+        "note": "按安特卫普临床系列和维也纳医科大学说明概括标准 HEARO 配置。术者负责规划与继续或转换的决策，机器人负责经确认的钻削。",
+        "steps": [
+          [
+            "选择病例与规划轨迹",
+            "术者依据高分辨率 CT 检查颞骨解剖、可达目标和邻近神经，批准路径。床旁准备影像设备、神经监测和常规手术备用器械。"
+          ],
+          [
+            "摆位、对接与配准",
+            "床旁团队完成定位设备安装及无菌准备并维持光学视线。术者核对患者与影像坐标及机器人装置的位置。"
+          ],
+          [
+            "分段钻削与术中复核",
+            "机器人按已批准的路径执行钻削。术者和床旁团队观察进展并管理术中影像、神经监测与检查节点。安全条件无法确认时，术者决定暂停或改用常规方法。"
+          ],
+          [
+            "置入电极并核查",
+            "在基础配置中术者完成电极进给。团队记录植入状态，协助复核影像、监测与器械清点，随后完成撤离。"
+          ]
+        ],
+        "links": [
+          [
+            "原厂实际病例 · 安特卫普 2018 年 HEARO 配置",
+            "https://www.cascination.com/en/hearo-success-story-antwerp"
+          ],
+          [
+            "同行评审临床系列 · 安特卫普 HEARO 25 名入选患者",
+            "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2022.804507/full"
+          ],
+          [
+            "大学医院实际病例教学 · 伯尔尼早期原型（商业版前）",
+            "https://www.youtube.com/watch?v=fuGg_Lk4kP4"
+          ]
+        ]
+      }
+    },
+    {
       "id": "intellijoint-hip",
       "name": "Intellijoint HIP · 微型光学导航",
       "brand": "Intellijoint Surgical",
@@ -4672,6 +4784,36 @@
       "desc": "da Vinci 5 引入力反馈器械，为组织操作提供额外的感觉通道。",
       "detail": "力反馈与完整触觉重建不同。技术适用范围、器械限制及禁忌证应查阅当地说明书；厂商模拟实验结果不应直接等同临床获益。",
       "source": "https://www.intuitive.com/en-us/products-and-services/da-vinci/5"
+    },
+    {
+      "id": "t-hearo-lead-channel-milling",
+      "title": "小孔耳蜗植入后，余量导线放在哪里？",
+      "date": "2021-11-11",
+      "tag": "耳科 · 机器人铣削",
+      "status": "研究中",
+      "desc": "改型 HEARO 在离体颞骨表面按规划铣出浅槽，用轻微过盈配合收纳电极导线，研究能否替代传统乳突腔内的导线收纳步骤。",
+      "detail": "Hermann 等在 12 个离体病例中完成了导线槽规划和铣削。槽的位置相对计划的横向均方根误差为 0.11 mm，深度为 0.08 mm。三次插入的电极止挡距预定位置尚差约 2–3 mm，但研究报告全部触点均在耳蜗内。实验没有进行长期疲劳、导线迁移或受力后听力验证，台架误差也不能直接换算临床安全事件率。下一步可测量固定保持力、循环牵拉后的位移、导线护套磨损和翻修时的可移除性，独立评估该改型的临床适用性。",
+      "source": "https://www.frontiersin.org/journals/surgery/articles/10.3389/fsurg.2021.742147/full",
+      "figures": [
+        {
+          "url": "assets/research/hearo-lead-channel-hermann.jpg",
+          "source": "https://www.frontiersin.org/journals/surgery/articles/10.3389/fsurg.2021.742147/full#F8",
+          "license": {
+            "label": "CC BY 4.0",
+            "url": "https://creativecommons.org/licenses/by/4.0/"
+          },
+          "caption": "Hermann 等，Frontiers in Surgery（2021），图 8。离体标本上的导线槽、嵌入后的导线及显微观察实拍，保留出版原图。"
+        },
+        {
+          "url": "assets/products/hearo-platform-hermann.jpg",
+          "source": "https://www.frontiersin.org/journals/surgery/articles/10.3389/fsurg.2021.742147/full#F4",
+          "license": {
+            "label": "CC BY 4.0",
+            "url": "https://creativecommons.org/licenses/by/4.0/"
+          },
+          "caption": "Hermann 等，Frontiers in Surgery（2021），图 4。HEARO 五轴机械臂、光学相机、导航设备与标本摆位的实物照片，右侧展示实验刀具及标本加工。图为离体实验改型，保留出版原图。"
+        }
+      ]
     }
   ],
   "pain": [
