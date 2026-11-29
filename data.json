@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "products": [
     {
       "id": "cuvis-joint",
@@ -1249,6 +1249,136 @@
           ]
         ],
         "links": []
+      }
+    },
+    {
+      "id": "iotasoft",
+      "name": "iotaSOFT 耳蜗电极进给机器人",
+      "brand": "iotaMotion",
+      "country": "美国",
+      "dept": "耳鼻咽喉科",
+      "departments": [
+        "耳鼻咽喉科"
+      ],
+      "sub": [
+        "耳蜗植入"
+      ],
+      "date": "2026-01-09",
+      "event": "美国 FDA 510(k) · 儿童适用范围扩展",
+      "kind": "手术机器人",
+      "toolType": "机器人平台",
+      "status": "已落地",
+      "releaseDate": "2022",
+      "releaseEvent": "美国第三季度限量商业投放",
+      "principle": "一次性无菌电动驱动单元卡入颞骨侧固定座，夹头夹持兼容电极阵列。术者在显微视野下设定进给方向，并借助控制台与脚踏控制推进速度及方向。",
+      "desc": "一次性无菌电动驱动单元卡入颞骨侧固定座，夹头夹持兼容电极阵列。术者在显微视野下设定进给方向，并借助控制台与脚踏控制推进速度及方向。",
+      "pain": "减少手持进给时速度波动，在狭窄术野中提供低速、可暂停的电极推进。仍需术者判断进给轴、异常阻力和目标深度。",
+      "detail": "美国 FDA 于 2021 年 10 月 1 日通过 De Novo（DEN190055）授权。厂商披露 2022 年第三季度在美国部分中心开始限量商业投放，具体月日未披露。2026 年 1 月 9 日的美国 510(k) 实质等同决定（K252339）将适用人群扩展至 4–12 岁儿童，覆盖影像显示耳蜗解剖正常的 4 岁及以上适用患者。厂商于 2025 年 5 月披露瑞士苏黎世大学医院的使用属于上市前研究。本条所述海外监管与商业节点均有明确地区。",
+      "features": [
+        "低速电动进给",
+        "一次性无菌驱动",
+        "可重复使用控制台与脚踏",
+        "显微视野下由术者控制"
+      ],
+      "images": [
+        "assets/products/iotasoft-drive-cho.jpg",
+        "assets/products/iotasoft-insertion-cho.jpg",
+        "assets/products/iotasoft-controls-cho.jpg"
+      ],
+      "imageSources": [
+        "https://www.kjorl.org/journal/view.php?number=8820#f2-kjorl-hns-2024-00192",
+        "https://www.kjorl.org/journal/view.php?number=8820#f3-kjorl-hns-2024-00192",
+        "https://www.kjorl.org/journal/view.php?number=8820#f1-kjorl-hns-2024-00192"
+      ],
+      "imageCaptions": [
+        "Cho 等，Korean Journal of Otorhinolaryngology–Head and Neck Surgery（2024），图 2。一次性驱动组件实物及术中底座固定照片。自出版 PDF 裁出完整图 2，排版文字除外。",
+        "Cho 等，同一论文图 3。电极夹持、进给与释放的显微术中实拍。自出版 PDF 裁出图片区域。",
+        "Cho 等，同一论文图 1。主机、脚踏和包装托盘内驱动组件实物。自出版 PDF 裁出图片区域。"
+      ],
+      "imageLicenses": [
+        {
+          "label": "CC BY-NC 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+        },
+        {
+          "label": "CC BY-NC 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+        },
+        {
+          "label": "CC BY-NC 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ],
+      "source": "https://www.accessdata.fda.gov/cdrh_docs/pdf25/K252339.pdf",
+      "feedback": [
+        {
+          "angle": "美国 FDA / 初始监管节点",
+          "tone": "De Novo 授权",
+          "text": "初始器械分类为用于人工耳蜗电极阵列的动力插入系统，限特定影像解剖和器械兼容范围。",
+          "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf19/DEN190055.pdf"
+        },
+        {
+          "angle": "美国 FDA / K252339",
+          "tone": "适用人群扩展",
+          "text": "监管摘要列出 IM-00 或 IM-05 一次性驱动单元。相较初始器械，设计、材料和软件一致，本次扩展 4–12 岁人群。",
+          "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf25/K252339.pdf"
+        },
+        {
+          "angle": "厂商 / 美国临床推广",
+          "tone": "商业投放及早期反馈",
+          "text": "2022 年第三季度开始限量商业投放；截至 2023 年 2 月公告已超过 125 例。病例数为厂商使用量统计，犹他大学术者对进给控制的评价来自厂商采访。",
+          "url": "https://iotamotion.com/press/iotamotion-surpasses-125-use-cases-in-limited-market-release-with-expansion-of-centers-to-take-place-in-2023/"
+        },
+        {
+          "angle": "医疗机构与厂商 / 瑞士",
+          "tone": "上市前临床研究",
+          "text": "苏黎世大学医院用该系统研究速度受控条件下的耳蜗电图。厂商把它作为美国以外的上市前研究披露。",
+          "url": "https://iotamotion.com/press/first-use-outside-of-us/"
+        },
+        {
+          "angle": "临床研究 / 爱荷华大学成人比较",
+          "tone": "一年听力随访",
+          "text": "机器人辅助组 23/27（85%）与手动组 17/24（71%）在一年内保留功能性声学听力，组间差异未达统计显著（p=0.31）。样本较小且两组电极配置存在差异，尚不能据此推断儿童长期获益。",
+          "url": "https://doi.org/10.1002/lary.32318"
+        },
+        {
+          "angle": "临床团队 / 操作经验",
+          "tone": "对位及转换条件",
+          "text": "Cho 等展示了颞骨底座、驱动头及连接控制台和脚踏的布局。团队需要预留底座与手动器械空间，术者在显微镜下核对电极方向。",
+          "url": "https://www.kjorl.org/journal/view.php?number=8820"
+        }
+      ],
+      "workflow": {
+        "title": "iotaSOFT 辅助人工耳蜗电极阵列进给",
+        "note": "按 Cho 等公开临床教学与美国 FDA 摘要概括。2024 年术中视频使用早期临床配置，FDA 后续扩展适用年龄时保持器械设计。",
+        "steps": [
+          [
+            "术前筛查和准备",
+            "术者审核耳蜗解剖、适应证和兼容电极，床旁团队准备显微设备、无菌驱动组件与手动备用器械。"
+          ],
+          [
+            "固定底座并对齐驱动头",
+            "术者完成显微暴露后布置固定座、驱动器与夹头，在显微镜下设定电极轨迹。团队核对连接、无菌边界和手动操作空间。"
+          ],
+          [
+            "术者控制平台进给",
+            "术者通过脚踏控制电动推进并监视电极方向和深度，按需暂停评估异常。床旁团队协助管理导线、吸引和备用器械。"
+          ],
+          [
+            "复核电极与收尾",
+            "术者确认电极阵列位置和预期植入状态，协同团队释放夹头、撤除驱动器与临时底座，完成植入核查及清点。"
+          ]
+        ],
+        "links": [
+          [
+            "同行评审实际病例与图解 · Cho 等（iotaSOFT 2024 年临床配置）",
+            "https://www.kjorl.org/journal/view.php?number=8820"
+          ],
+          [
+            "论文补充术中教学视频 · iotaSOFT 2024 年配置",
+            "https://www.kjorl.org/upload/media/kjorl-hns-2024-00192-Supplementary-Video-1.mp4"
+          ]
+        ]
       }
     },
     {
@@ -4658,6 +4788,41 @@
           "url": "assets/research/robecs-training-appel.png",
           "caption": "Appel 等，Journal of Robotic Surgery（2026），图 1。上为 VR 术式模拟，下为机器人器械在实体合成器官模型上的训练实拍，原图未修改。",
           "source": "https://link.springer.com/article/10.1007/s11701-026-04136-4#Fig1",
+          "license": {
+            "label": "CC BY 4.0",
+            "url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "design-cochlear-insertion-depth-trauma",
+      "title": "耳蜗慢速进给怎样同时验证插入深度与组织损伤？",
+      "tag": "可用性验证",
+      "date": "2026-10-03",
+      "status": "配对颞骨实验",
+      "desc": "以匹配耳蜗大小的人颞骨对比 iotaSOFT 和人工插入，把电极推进深度、耳蜗外触点数与组织损伤一起测量。",
+      "detail": "Andersson 等，European Archives of Oto-Rhino-Laryngology，2026 年 10 月 3 日。",
+      "analysis": {
+        "highlight": "iotaSOFT 让术者手动对定夹头方向，再由电机维持低速推进。稳定进给有望减小操作速度波动，但当耳蜗腔道变窄时，单看损伤分数可能忽略电极停得更浅。设计验证需要把目标深度与异常停止一起记录。",
+        "evidence": "研究在 20 块按耳蜗大小配对的人颞骨中完成 10 次机器辅助和 10 次人工插入，有一块存在畸形的标本被排除出统计。机器人组未观察到跨阶移位，人工组观察到 3 次。机器人组平均插入角为 304°，人工组为 428°，机器人组平均耳蜗外触点也更多。研究只测一种直型电极，属于离体实验，无法验证患者术后听力或把损伤差异单独归于速度控制。",
+        "application": "将耳蜗鼓阶局部高度和预计插入角作为分层变量。在相同目标深度分层下比较驱动与手动操作，同步登记异常暂停、耳蜗外触点、影像分级与进给时间。若进行临床验证，再加入装置停用原因、残余听力及随访时点。"
+      },
+      "source": "https://link.springer.com/article/10.1007/s00405-026-10613-1",
+      "figures": [
+        {
+          "url": "assets/products/iotasoft-drive-cho.jpg",
+          "caption": "Cho 等，Korean Journal of Otorhinolaryngology–Head and Neck Surgery（2024），图 2。一次性驱动组件实物及术中底座固定照片。自出版 PDF 裁出完整图 2，排版文字除外。 此图为同型号另一项临床教学的实物和术中记录。",
+          "source": "https://www.kjorl.org/journal/view.php?number=8820#f2-kjorl-hns-2024-00192",
+          "license": {
+            "label": "CC BY-NC 4.0",
+            "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+          }
+        },
+        {
+          "url": "assets/research/iotasoft-drive-andersson.jpg",
+          "caption": "Andersson 等（2026），图 1。颞骨实验所用 iotaSOFT 进给组件及作者标注，保留出版图。",
+          "source": "https://link.springer.com/article/10.1007/s00405-026-10613-1/figures/1",
           "license": {
             "label": "CC BY 4.0",
             "url": "https://creativecommons.org/licenses/by/4.0/"
