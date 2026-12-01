@@ -236,3 +236,5 @@ html{scroll-padding-top:var(--site-header-height,86px)}.content-module{scroll-ma
   margin: auto;
   object-fit: contain;
 }
+
+[data-open-item]{cursor:pointer}

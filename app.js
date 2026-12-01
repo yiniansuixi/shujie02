@@ -46,7 +46,12 @@ function render(){
     render();
   }};
 }
-function productCard(x){const clinical=x.feedback?.some(f=>f.angle.includes('临床研究'));const safety=x.feedback?.some(f=>f.tone==='安全信息');return `<article class="card"><div class="card-media ${x.id==='dv5'?'photo':''}" onclick="if (!event.target.closest('.image-zoom-trigger')) openItem('${x.id}')"><span class="pill">${esc(x.dept)} · ${esc(x.sub.join(' / '))}</span><button class="bookmark ${saved.includes(x.id)?'on':''}" aria-label="${saved.includes(x.id)?'取消收藏':'收藏'} ${esc(x.name)}" onclick="event.stopPropagation();toggleSave('${x.id}')">${saved.includes(x.id)?'★':'☆'}</button>${x.images.length?zoomableImage(`<img loading="lazy" src="${esc(coverImage(x))}" alt="${esc(x.name)} 产品图片" onerror="retryCover(this,'${x.id}')">`, x.name):`<div class="placeholder"><small>${esc(x.country)} / ${esc(x.kind)}</small><b>${esc(x.name)}</b><small>官方产品图片待核实</small></div>`}</div><div class="card-body"><div class="card-copy"><div class="brandline">${esc(x.brand)}<span>${esc(x.status)}</span></div><h3><button onclick="openItem('${x.id}')">${esc(x.name)}</button></h3><p>${esc(x.principle||x.desc)}</p><div class="pain-preview"><b>解决什么</b> ${esc(x.pain)}</div><div class="tags"><span>${esc(x.country)}</span><span>${esc(x.kind)}</span>${clinical?'<span>有临床研究</span>':''}${safety?'<span class="safety-tag">含监管安全信息</span>':''}</div></div><div class="card-bottom"><span>${esc(x.date.replaceAll('-','.'))}<br><small>${esc(x.event)}</small></span><button onclick="openItem('${x.id}')">原理与反馈 ↗</button></div></div></article>`}
+function productCard(x){const clinical=x.feedback?.some(f=>f.angle.includes('临床研究'));const safety=x.feedback?.some(f=>f.tone==='安全信息');return `<article class="card" data-open-item="${esc(x.id)}"><div class="card-media ${x.id==='dv5'?'photo':''}"><span class="pill">${esc(x.dept)} · ${esc(x.sub.join(' / '))}</span><button class="bookmark ${saved.includes(x.id)?'on':''}" aria-label="${saved.includes(x.id)?'取消收藏':'收藏'} ${esc(x.name)}" onclick="event.stopPropagation();toggleSave('${x.id}')">${saved.includes(x.id)?'★':'☆'}</button>${x.images.length?zoomableImage(`<img loading="lazy" src="${esc(coverImage(x))}" alt="${esc(x.name)} 产品图片" onerror="retryCover(this,'${x.id}')">`, x.name):`<div class="placeholder"><small>${esc(x.country)} / ${esc(x.kind)}</small><b>${esc(x.name)}</b><small>官方产品图片待核实</small></div>`}</div><div class="card-body"><div class="card-copy"><div class="brandline">${esc(x.brand)}<span>${esc(x.status)}</span></div><h3><button onclick="openItem('${x.id}')">${esc(x.name)}</button></h3><p>${esc(x.principle||x.desc)}</p><div class="pain-preview"><b>解决什么</b> ${esc(x.pain)}</div><div class="tags"><span>${esc(x.country)}</span><span>${esc(x.kind)}</span>${clinical?'<span>有临床研究</span>':''}${safety?'<span class="safety-tag">含监管安全信息</span>':''}</div></div><div class="card-bottom"><span>${esc(x.date.replaceAll('-','.'))}<br><small>${esc(x.event)}</small></span><button onclick="openItem('${x.id}')">原理与反馈 ↗</button></div></div></article>`}
+document.addEventListener('click', event => {
+  if (event.defaultPrevented || event.target.closest('button, a, input, select, textarea, [role="button"]')) return;
+  const card = event.target.closest('[data-open-item]');
+  if (card) openItem(card.dataset.openItem);
+});
 function listCard(x){return `<article class="list-item" tabindex="0" onclick="openItem('${x.id}')" onkeydown="if(event.key==='Enter')openItem('${x.id}')"><time>${esc(x.date)}</time><div><span class="pill ${x.status==='研究中'?'research':''}">${esc(x.status)}</span> <small>${esc(x.tag)}</small><h3>${esc(x.title)}</h3><p>${esc(x.desc)}</p></div><button aria-label="查看详情">↗</button></article>`}
 function coverImage(product) {
   return product.cover || product.images.find(url => !url.startsWith('https://')) || product.images[0];
@@ -146,6 +151,7 @@ function renderFeaturedRobot() {
   const today = new Intl.DateTimeFormat('sv-SE', {timeZone: 'Asia/Shanghai'}).format(new Date());
   const selection = selectLatestReleasedRobot(data.products, today);
   if (!selection) {
+    delete featured.dataset.openItem;
     featured.hidden = true;
     return;
   }
@@ -155,6 +161,7 @@ function renderFeaturedRobot() {
     <div class="visual-bottom"><div><small>${esc(product.dept)} · ${esc(product.releaseEvent || (product.date === release ? product.event : '已核实商业发布'))} · ${esc(release)}</small>
     <strong>${esc(product.name)}</strong></div><button type="button" aria-label="查看 ${esc(product.name)}">↗</button></div>
     <span class="imagecredit">产品图片 · ${esc(product.brand)}</span>`;
+  featured.dataset.openItem = product.id;
   featured.querySelector('.visual-bottom button').onclick = () => openItem(product.id);
 }
 
