@@ -1,0 +1,1022 @@
+{
+  "cuvis-joint": [
+    {
+      "title": "CUVIS-joint 全膝置换机器人系统演示",
+      "url": "https://www.youtube.com/watch?v=Vpq4X-UnNgA",
+      "kind": "产品演示",
+      "source": "CUREXO",
+      "region": "international",
+      "match": "exact"
+    },
+    {
+      "title": "CUVIS-joint 日版产品演示",
+      "url": "https://prdct-search.kyocera.co.jp/doctor/m_f/movie/cas/cuvis-joint/cuvis-joint-movie.html",
+      "kind": "产品演示",
+      "source": "京瓷医疗",
+      "region": "international",
+      "match": "exact"
+    }
+  ],
+  "surgipulse-mteer": [
+    {
+      "title": "经导管二尖瓣修复研究平台：器械操作（论文末尾补充视频）",
+      "url": "https://link.springer.com/article/10.1007/s10554-024-03227-3",
+      "kind": "论文补充视频",
+      "source": "The International Journal of Cardiovascular Imaging",
+      "region": "international",
+      "match": "exact"
+    }
+  ],
+  "sky": [
+    {
+      "title": "上交会鸿鹄与图迈设备展示（鸿鹄段）",
+      "url": "https://www.bilibili.com/video/BV1NN411y7e8/",
+      "kind": "产品报道",
+      "source": "哔哩哔哩 · 上交会展商风采",
+      "region": "cn",
+      "match": "exact"
+    },
+    {
+      "title": "鸿鹄辅助全膝置换工作流",
+      "url": "https://vimeo.com/926156200",
+      "kind": "术式动画",
+      "source": "微创医疗",
+      "region": "international",
+      "match": "exact"
+    }
+  ],
+  "liberty-endovascular": [
+    {
+      "title": "LIBERTY 血管介入驱动系统动画",
+      "url": "https://vimeo.com/760059337",
+      "kind": "产品演示",
+      "source": "Vimeo · LIBERTY",
+      "region": "international",
+      "match": "exact"
+    },
+    {
+      "title": "Microbot LIBERTY 平台演示",
+      "url": "https://www.youtube.com/watch?v=floCmzQRXpw",
+      "kind": "产品演示",
+      "source": "YouTube",
+      "region": "international",
+      "match": "exact"
+    }
+  ],
+  "toumai": [
+    {
+      "title": "图迈多孔腔镜机器人系统展示",
+      "url": "https://www.bilibili.com/video/BV13v4y1j7vr/",
+      "kind": "产品演示",
+      "source": "哔哩哔哩",
+      "region": "cn",
+      "match": "exact"
+    },
+    {
+      "title": "上交会图迈腔镜机器人展示（图迈段）",
+      "url": "https://www.bilibili.com/video/BV1NN411y7e8/",
+      "kind": "产品报道",
+      "source": "哔哩哔哩 · 上交会展商风采",
+      "region": "cn",
+      "match": "exact"
+    }
+  ],
+  "ssi-mantra3": [
+    {
+      "title": "SSi Mantra 3 左侧部分肾切除",
+      "url": "https://www.youtube.com/watch?v=JqgGT303yMM",
+      "kind": "手术实拍",
+      "source": "YouTube · 术者发布",
+      "region": "international",
+      "match": "exact"
+    },
+    {
+      "title": "SSi Mantra 3 手术室应用纪实",
+      "url": "https://www.youtube.com/watch?v=8KRoIHC-u6g",
+      "kind": "病例报道",
+      "source": "YouTube",
+      "region": "international",
+      "match": "exact"
+    }
+  ],
+  "hugo": [
+    {
+      "title": "Hugo RAS 系统与独立臂车展示",
+      "url": "https://www.bilibili.com/video/BV1ch411J74f/",
+      "kind": "产品演示",
+      "source": "哔哩哔哩",
+      "region": "cn",
+      "match": "exact"
+    },
+    {
+      "title": "腹股沟疝修补：Hugo RAS 摆位与对接",
+      "url": "https://link.springer.com/article/10.1007/s11701-024-02179-z#Sec6",
+      "kind": "论文补充视频",
+      "source": "Journal of Robotic Surgery",
+      "region": "international",
+      "match": "exact"
+    },
+    {
+      "title": "Hugo RAS 首例患者手术回顾",
+      "url": "https://www.youtube.com/watch?v=M5D0_jdrAmk",
+      "kind": "病例报道",
+      "source": "美敦力",
+      "region": "international",
+      "match": "exact"
+    },
+    {
+      "title": "Hugo RAS 系统组成与操作方式",
+      "url": "https://www.youtube.com/watch?v=5PfG_I4Yv8g",
+      "kind": "产品动画",
+      "source": "美敦力",
+      "region": "international",
+      "match": "exact"
+    }
+  ],
+  "otoarm-otodrive": [
+    {
+      "title": "OTOARM 固定与 OTODRIVE 电极驱动演示",
+      "url": "https://www.youtube.com/watch?v=ItpIz4Lvzfc",
+      "kind": "操作演示",
+      "source": "MED-EL",
+      "region": "international",
+      "match": "exact"
+    }
+  ],
+  "monarch": [
+    {
+      "title": "MONARCH 平台术前规划与配准",
+      "url": "https://www.youtube.com/watch?v=gaEaywK-eY4",
+      "kind": "操作教学",
+      "source": "AABIP",
+      "region": "international",
+      "match": "family"
+    },
+    {
+      "title": "MONARCH 平台导航与活检",
+      "url": "https://www.youtube.com/watch?v=58-kH0LI_jM",
+      "kind": "操作教学",
+      "source": "AABIP",
+      "region": "international",
+      "match": "family"
+    },
+    {
+      "title": "MONARCH 机器人支气管镜平台介绍",
+      "url": "https://www.youtube.com/watch?v=rZGPNH8iOcw",
+      "kind": "产品演示",
+      "source": "强生医疗科技",
+      "region": "international",
+      "match": "family"
+    }
+  ],
+  "ottava": [
+    {
+      "title": "OTTAVA 一体式手术台与机器人系统介绍",
+      "url": "https://www.youtube.com/watch?v=WgUZmfTjwcs",
+      "kind": "产品演示",
+      "source": "强生医疗科技",
+      "region": "international",
+      "match": "exact"
+    }
+  ],
+  "rps": [
+    {
+      "title": "Mako RPS 手持式截骨设备讲解",
+      "url": "https://www.youtube.com/watch?v=_d-zbT3tEV4",
+      "kind": "产品讲解",
+      "source": "YouTube · 医生讲解",
+      "region": "international",
+      "match": "exact"
+    }
+  ],
+  "rossum": [
+    {
+      "title": "骨盆骨折复位：临床研究期系统（补充视频 S1）",
+      "url": "https://www.mdpi.com/2077-0383/11/6/1598",
+      "kind": "论文补充视频",
+      "source": "北京积水潭医院团队 / Journal of Clinical Medicine",
+      "region": "international",
+      "match": "family"
+    }
+  ],
+  "ak": [
+    {
+      "title": "爱康 K3 膝关节机器人系统演示",
+      "url": "https://www.youtube.com/watch?v=A73svEYFKEo",
+      "kind": "产品演示",
+      "source": "YouTube · AK K3",
+      "region": "international",
+      "match": "family"
+    },
+    {
+      "title": "爱康 K3 关节置换机器人讲解",
+      "url": "https://www.youtube.com/watch?v=a9C8zFo6H1Q",
+      "kind": "产品讲解",
+      "source": "YouTube · K3 Robotic system",
+      "region": "international",
+      "match": "family"
+    }
+  ],
+  "iotasoft": [
+    {
+      "title": "iotaSOFT 耳蜗电极进给实际病例",
+      "url": "https://www.kjorl.org/upload/media/kjorl-hns-2024-00192-Supplementary-Video-1.mp4",
+      "kind": "手术实拍",
+      "source": "Korean Journal of Otorhinolaryngology",
+      "region": "international",
+      "match": "exact"
+    },
+    {
+      "title": "iotaSOFT 装夹与植入工作流",
+      "url": "https://iotamotion.com/surgeons/",
+      "kind": "术式动画",
+      "source": "iotaMotion",
+      "region": "international",
+      "match": "exact"
+    }
+  ],
+  "yomi": [
+    {
+      "title": "Yomi S 现场种植演示与病例讲解",
+      "url": "https://www.dentistrytoday.com/robotic-assisted-implant-surgery-the-yomi-s-in-action/",
+      "kind": "手术实拍",
+      "source": "Dentistry Today",
+      "region": "international",
+      "match": "exact"
+    },
+    {
+      "title": "Yomi S 新一代机器人引导系统",
+      "url": "https://www.youtube.com/watch?v=BrUcceNKVqc",
+      "kind": "产品演示",
+      "source": "Neocis",
+      "region": "international",
+      "match": "exact"
+    },
+    {
+      "title": "Yomi S 产品原厂演示（页内视频）",
+      "url": "https://www.neocis.com/solutions/gen-02/",
+      "kind": "产品演示",
+      "source": "Neocis",
+      "region": "international",
+      "match": "exact"
+    }
+  ],
+  "mako": [
+    {
+      "title": "Mako 机械臂辅助全膝置换（双语字幕）",
+      "url": "https://www.bilibili.com/video/BV1YZ4y147ed/",
+      "kind": "术式演示",
+      "source": "哔哩哔哩",
+      "region": "cn",
+      "match": "family"
+    },
+    {
+      "title": "Mako 4 手术室现场介绍",
+      "url": "https://www.youtube.com/watch?v=C22ix5FzQnY",
+      "kind": "产品演示",
+      "source": "YouTube",
+      "region": "international",
+      "match": "exact"
+    },
+    {
+      "title": "Mako 机械臂辅助全膝置换完整手术（中文字幕）",
+      "url": "https://jomi.com/article/214/mako-robotic-arm-assisted-total-knee-arthroplasty/video/zh",
+      "kind": "手术实拍",
+      "source": "Journal of Medical Insight",
+      "region": "international",
+      "match": "family"
+    },
+    {
+      "title": "Mako 全膝置换手术视频合集",
+      "url": "https://strykerapps.github.io/Med_Ed/02_02_TKA_Videos/desktop-tablet/index.html",
+      "kind": "视频合集",
+      "source": "史赛克",
+      "region": "international",
+      "match": "family"
+    }
+  ],
+  "toumaisp": [
+    {
+      "title": "图迈单孔系统及机械臂展示",
+      "url": "https://www.youtube.com/watch?v=OlE4rq0WfOQ",
+      "kind": "产品演示",
+      "source": "微创机器人",
+      "region": "international",
+      "match": "exact"
+    },
+    {
+      "title": "图迈单孔系统启用现场（菲律宾）",
+      "url": "https://www.youtube.com/watch?v=YIAydPUBX7k",
+      "kind": "产品报道",
+      "source": "YouTube · 当地媒体",
+      "region": "international",
+      "match": "exact"
+    }
+  ],
+  "dexter": [
+    {
+      "title": "Dexter 乙状结肠切除：机器人与腹腔镜切换",
+      "url": "https://www.youtube.com/watch?v=w9dKq4BuvfU",
+      "kind": "手术实拍",
+      "source": "Distalmotion",
+      "region": "international",
+      "match": "exact"
+    },
+    {
+      "title": "Dexter 机器人系统与工作流介绍",
+      "url": "https://www.youtube.com/watch?v=T0y0UjZmYH0",
+      "kind": "产品演示",
+      "source": "Distalmotion",
+      "region": "international",
+      "match": "exact"
+    }
+  ],
+  "versius": [
+    {
+      "title": "Versius 胆囊切除分步演示",
+      "url": "https://www.sages.org/video/v136-versius-robot-assisted-cholecystectomy-step-by-step/",
+      "kind": "手术实拍",
+      "source": "SAGES",
+      "region": "international",
+      "match": "exact"
+    },
+    {
+      "title": "Versius 模块化臂车和系统介绍",
+      "url": "https://www.youtube.com/watch?v=6mhu4E_cZ5Q",
+      "kind": "产品演示",
+      "source": "CMR Surgical",
+      "region": "international",
+      "match": "exact"
+    }
+  ],
+  "hydros": [
+    {
+      "title": "HYDROS 机器人水射流消融工作流",
+      "url": "https://www.youtube.com/watch?v=O1rCLp-YA2A",
+      "kind": "术式动画",
+      "source": "PROCEPT BioRobotics",
+      "region": "international",
+      "match": "exact"
+    }
+  ],
+  "symani": [
+    {
+      "title": "Symani 显微手术机器人系统介绍",
+      "url": "https://www.youtube.com/watch?v=Om1871Qb33I",
+      "kind": "产品演示",
+      "source": "MMI",
+      "region": "international",
+      "match": "exact"
+    },
+    {
+      "title": "Symani 显微手术验证演示",
+      "url": "https://vimeo.com/866851940",
+      "kind": "操作演示",
+      "source": "Vimeo · Symani 验证",
+      "region": "international",
+      "match": "exact"
+    },
+    {
+      "title": "显微吻合与临床应用教学视频合集",
+      "url": "https://www.mmimicro.com/education/professional-presentations/",
+      "kind": "视频合集",
+      "source": "MMI",
+      "region": "international",
+      "match": "exact"
+    }
+  ],
+  "dv5": [
+    {
+      "title": "达芬奇 5 发布与功能预览（中字）",
+      "url": "https://www.bilibili.com/video/BV1oC411h7Mf/",
+      "kind": "产品演示",
+      "source": "哔哩哔哩",
+      "region": "cn",
+      "match": "exact"
+    },
+    {
+      "title": "da Vinci 5 系统与控制台介绍",
+      "url": "https://www.youtube.com/watch?v=MxIuOdny2cs",
+      "kind": "产品演示",
+      "source": "Intuitive",
+      "region": "international",
+      "match": "exact"
+    },
+    {
+      "title": "da Vinci 5 操作界面演示",
+      "url": "https://vimeo.com/1023246558",
+      "kind": "界面演示",
+      "source": "Vimeo · Da Vinci 5 UI",
+      "region": "international",
+      "match": "exact"
+    },
+    {
+      "title": "da Vinci 5 系统及人机工程原厂视频",
+      "url": "https://www.intuitive.com/en-us/about-us/newsroom/press-resources",
+      "kind": "视频合集",
+      "source": "Intuitive · 找 Da Vinci 5 条目",
+      "region": "international",
+      "match": "exact"
+    }
+  ],
+  "rone": [
+    {
+      "title": "R-One 首批人体介入病例操作",
+      "url": "https://www.youtube.com/watch?v=aGC_W08g1v8",
+      "kind": "手术实拍",
+      "source": "Robocath",
+      "region": "international",
+      "match": "exact"
+    },
+    {
+      "title": "德国首例 R-One 冠脉介入视频报道",
+      "url": "https://www.dicardiology.com/videos/video-first-robotic-pci-case-germany-robocath-r-one-system",
+      "kind": "病例报道",
+      "source": "DAIC",
+      "region": "international",
+      "match": "exact"
+    }
+  ],
+  "edgesp": [
+    {
+      "title": "精锋单孔系统实验环境操作",
+      "url": "https://www.youtube.com/watch?v=BJYlpTxTu3E",
+      "kind": "操作演示",
+      "source": "YouTube · Edge-Medical 单孔演示",
+      "region": "international",
+      "match": "family"
+    },
+    {
+      "title": "精锋 SP1000 与 da Vinci SP 结构对比",
+      "url": "https://www.youtube.com/watch?v=u0Rf9vtD6OQ",
+      "kind": "产品对比",
+      "source": "YouTube",
+      "region": "international",
+      "match": "exact"
+    }
+  ],
+  "shurui": [
+    {
+      "title": "术锐单孔腔镜系统和蛇形器械展示",
+      "url": "https://www.bilibili.com/video/BV15ecqzUEad/",
+      "kind": "产品演示",
+      "source": "哔哩哔哩",
+      "region": "cn",
+      "match": "exact"
+    },
+    {
+      "title": "术锐单孔机器人的灵巧操作展示",
+      "url": "https://www.youtube.com/watch?v=VGttTCcRiWM",
+      "kind": "产品报道",
+      "source": "YouTube · 活力中国",
+      "region": "international",
+      "match": "exact"
+    }
+  ],
+  "miaoshou": [
+    {
+      "title": "威高妙手腔镜手术机器人系统展示",
+      "url": "https://www.bilibili.com/video/BV1km4y1e76p/",
+      "kind": "产品演示",
+      "source": "哔哩哔哩",
+      "region": "cn",
+      "match": "exact"
+    }
+  ],
+  "robotol-cochlear": [
+    {
+      "title": "RobOtol 辅助耳蜗电极翻修",
+      "url": "https://www.youtube.com/watch?v=duaP9e72uME",
+      "kind": "手术实拍",
+      "source": "AP-HP / 索邦大学术者团队",
+      "region": "international",
+      "match": "exact"
+    }
+  ],
+  "edge": [
+    {
+      "title": "精锋 MP1000 多孔系统演示",
+      "url": "https://www.youtube.com/watch?v=GC-jdtFNmqk",
+      "kind": "产品演示",
+      "source": "YouTube · Edge Medical",
+      "region": "international",
+      "match": "exact"
+    },
+    {
+      "title": "精锋腔镜机器人产品报道",
+      "url": "https://www.youtube.com/watch?v=o265cZeZ7PQ",
+      "kind": "产品报道",
+      "source": "腾讯视频报道 · YouTube",
+      "region": "international",
+      "match": "family"
+    }
+  ],
+  "kang": [
+    {
+      "title": "康多 KD-SR-01 辅助膀胱瓣输尿管重建",
+      "url": "https://intbrazjurol.com.br/20250341_han_et_al/",
+      "kind": "手术实拍",
+      "source": "北京大学第一医院团队 / International Brazilian Journal of Urology",
+      "region": "international",
+      "match": "exact"
+    },
+    {
+      "title": "康多腔镜手术机器人演示（视频未标型号）",
+      "url": "https://www.youtube.com/watch?v=FAjm4enbODI",
+      "kind": "产品演示",
+      "source": "YouTube · Sagebot",
+      "region": "international",
+      "match": "family"
+    }
+  ],
+  "monarchuro": [
+    {
+      "title": "MONARCH 泌尿平台肾结石应用访谈",
+      "url": "https://www.urologytimes.com/view/dr-marcelino-rivera-on-the-monarch-platform-for-kidney-stone-removal",
+      "kind": "临床应用讲解",
+      "source": "Urology Times",
+      "region": "international",
+      "match": "exact"
+    }
+  ],
+  "yuanhua": [
+    {
+      "title": "锟铻全骨科手术机器人广交会实机演示",
+      "url": "https://huacheng.gz-cmc.com/pages/2025/04/15/e3189a4d15c04e6ab588740b8d5ab6e6.html",
+      "kind": "产品报道",
+      "source": "广州日报 · 新花城",
+      "region": "cn",
+      "match": "exact"
+    },
+    {
+      "title": "元化锟铻机器人现场应用与展区采访",
+      "url": "https://www.dutenews.com/n/video/60079764",
+      "kind": "产品报道",
+      "source": "深圳报业集团 · 读特",
+      "region": "cn",
+      "match": "exact"
+    }
+  ],
+  "lantern": [
+    {
+      "title": "OrthAlign Lantern 导航辅助全膝置换",
+      "url": "https://www.youtube.com/watch?v=rgykx-Qz1pI",
+      "kind": "术式演示",
+      "source": "OrthAlign",
+      "region": "international",
+      "match": "exact"
+    },
+    {
+      "title": "Lantern 全膝运动学对线演示",
+      "url": "https://www.youtube.com/watch?v=x-5-RePDdm8",
+      "kind": "操作教学",
+      "source": "OrthAlign",
+      "region": "international",
+      "match": "exact"
+    },
+    {
+      "title": "Lantern Balance 间隙平衡演示",
+      "url": "https://vimeo.com/866960865",
+      "kind": "操作演示",
+      "source": "OrthAlign",
+      "region": "international",
+      "match": "family"
+    }
+  ],
+  "yake": [
+    {
+      "title": "雅客智慧 Yakebot 自主式口腔种植系统",
+      "url": "https://www.youtube.com/watch?v=ZEp_Zv_TNHc",
+      "kind": "产品演示",
+      "source": "YouTube · Yakebot",
+      "region": "international",
+      "match": "exact"
+    },
+    {
+      "title": "Yakebot 即刻种植演示",
+      "url": "https://www.youtube.com/watch?v=GvpLP_JUD2I",
+      "kind": "手术实拍",
+      "source": "YouTube · 术者发布",
+      "region": "international",
+      "match": "exact"
+    }
+  ],
+  "anovo": [
+    {
+      "title": "Anovo 经自然腔道手术系统演示",
+      "url": "https://vimeo.com/770046761",
+      "kind": "产品演示",
+      "source": "Momentis Surgical",
+      "region": "international",
+      "match": "exact"
+    }
+  ],
+  "velys": [
+    {
+      "title": "VELYS 膝关节演示与动画",
+      "url": "https://www.jnjmedtech.com/en-US/products/enabling-tech/evidence-and-video-library/knee-videos",
+      "kind": "视频合集",
+      "source": "强生医疗科技",
+      "region": "international",
+      "match": "exact"
+    },
+    {
+      "title": "VELYS 单髁膝置换分步视频",
+      "url": "https://jnjinstitute.com/en-us/online-profed-resources/resources/unicompartmental-knee-arthroplasty-velys-system-dr-philip-huang-do",
+      "kind": "操作教学",
+      "source": "Johnson & Johnson Institute",
+      "region": "international",
+      "match": "exact"
+    },
+    {
+      "title": "VELYS 全膝置换配准（日语）",
+      "url": "https://www.youtube.com/watch?v=fVJnqDSJX_0",
+      "kind": "操作教学",
+      "source": "YouTube · 日本临床教学",
+      "region": "international",
+      "match": "exact"
+    }
+  ],
+  "hinotori": [
+    {
+      "title": "hinotori 模拟手术操作片段",
+      "url": "https://www.youtube.com/watch?v=gDVRizUbDcE",
+      "kind": "操作演示",
+      "source": "Surgical Robotics Technology",
+      "region": "international",
+      "match": "exact"
+    },
+    {
+      "title": "hinotori 手术机器人系统介绍",
+      "url": "https://www.youtube.com/watch?v=d57FacoRTnw",
+      "kind": "产品演示",
+      "source": "YouTube",
+      "region": "international",
+      "match": "exact"
+    }
+  ],
+  "cori": [
+    {
+      "title": "CORI 全膝置换与数字张力器工作流",
+      "url": "https://smithnephew.bcst.md/videos/animation-tka-workflow-with-coriandtrade-system-featuring-the-coriandtrade-digital-tensioner",
+      "kind": "术式动画",
+      "source": "施乐辉",
+      "region": "international",
+      "match": "exact"
+    },
+    {
+      "title": "CORI 辅助全膝置换操作流程",
+      "url": "https://www.practicalcourseorthopedics.com/cases-resources/learn-technique/tka-robotic-workflow-using-cori-surgical-system",
+      "kind": "操作教学",
+      "source": "Practical Course Orthopedics",
+      "region": "international",
+      "match": "exact"
+    },
+    {
+      "title": "CORI 手持式机器人系统演示",
+      "url": "https://www.youtube.com/watch?v=sp-62kzjFDY",
+      "kind": "产品演示",
+      "source": "施乐辉",
+      "region": "international",
+      "match": "exact"
+    }
+  ],
+  "naviswiss-hip": [
+    {
+      "title": "Naviswiss HIP 无影像髋关节导航（页内视频）",
+      "url": "https://naviswiss.us/solutions/hip/",
+      "kind": "产品演示",
+      "source": "Naviswiss",
+      "region": "international",
+      "match": "exact"
+    },
+    {
+      "title": "Naviswiss 髋关节置换导航",
+      "url": "https://www.youtube.com/watch?v=ktwWO93j8Io",
+      "kind": "产品演示",
+      "source": "YouTube · Naviswiss",
+      "region": "international",
+      "match": "exact"
+    }
+  ],
+  "hearo-cochlear": [
+    {
+      "title": "HEARO 规划与耳蜗通道钻削演示",
+      "url": "https://www.youtube.com/watch?v=KT9cnK0r9bc",
+      "kind": "产品演示",
+      "source": "YouTube · HEARO",
+      "region": "international",
+      "match": "exact"
+    },
+    {
+      "title": "安特卫普团队讲解 HEARO 机器人耳蜗植入",
+      "url": "https://www.youtube.com/watch?v=cWdgPciurbo",
+      "kind": "病例讲解",
+      "source": "YouTube · 术者团队",
+      "region": "international",
+      "match": "exact"
+    },
+    {
+      "title": "伯尔尼早期机器人耳蜗植入病例",
+      "url": "https://www.youtube.com/watch?v=fuGg_Lk4kP4",
+      "kind": "手术实拍",
+      "source": "伯尔尼大学医院",
+      "region": "international",
+      "match": "family"
+    }
+  ],
+  "intellijoint-hip": [
+    {
+      "title": "Intellijoint HIP 前、外侧和后方入路视频与现场手术",
+      "url": "https://intellijointsurgical.com/videos-education/",
+      "kind": "视频合集",
+      "source": "Intellijoint Surgical",
+      "region": "international",
+      "match": "exact"
+    },
+    {
+      "title": "Intellijoint HIP 前方入路完整演示",
+      "url": "https://www.youtube.com/watch?v=2wFkK4ln5tU",
+      "kind": "操作教学",
+      "source": "Intellijoint Surgical",
+      "region": "international",
+      "match": "exact"
+    },
+    {
+      "title": "Intellijoint HIP 导航辅助全髋置换",
+      "url": "https://www.youtube.com/watch?v=4tIL2T0rQ4E",
+      "kind": "术式演示",
+      "source": "YouTube",
+      "region": "international",
+      "match": "exact"
+    }
+  ],
+  "preceyes": [
+    {
+      "title": "PRECEYES 视网膜显微操作系统",
+      "url": "https://www.youtube.com/watch?v=a0v7vpRSNu0",
+      "kind": "产品演示",
+      "source": "YouTube · PRECEYES",
+      "region": "international",
+      "match": "family"
+    },
+    {
+      "title": "PRECEYES 早期机器人眼内手术试验",
+      "url": "https://www.youtube.com/watch?v=Zq7MSD5BTSI",
+      "kind": "手术实拍",
+      "source": "YouTube · 早期临床试验",
+      "region": "international",
+      "match": "family"
+    }
+  ],
+  "rosabrain": [
+    {
+      "title": "ROSA ONE Brain：SEEG 操作演示",
+      "url": "https://zimmerbiomet.tv/videos/1915?a=surgeon",
+      "kind": "操作教学",
+      "source": "捷迈邦美",
+      "region": "international",
+      "match": "exact"
+    },
+    {
+      "title": "ROSA ONE Brain 神经外科系统视频合集",
+      "url": "https://zimmerbiomet.tv/channels/93?a=surgeon",
+      "kind": "视频合集",
+      "source": "捷迈邦美",
+      "region": "international",
+      "match": "exact"
+    }
+  ],
+  "ion": [
+    {
+      "title": "Ion 设备准备与布置",
+      "url": "https://www.youtube.com/watch?v=ZoiSOcKWG9M",
+      "kind": "操作教学",
+      "source": "AABIP",
+      "region": "international",
+      "match": "exact"
+    },
+    {
+      "title": "Ion 影像与路径规划",
+      "url": "https://www.youtube.com/watch?v=rYDDM08IwgY",
+      "kind": "操作教学",
+      "source": "AABIP",
+      "region": "international",
+      "match": "exact"
+    },
+    {
+      "title": "Ion 配准与导航",
+      "url": "https://www.youtube.com/watch?v=oIDwr_HSWGo",
+      "kind": "操作教学",
+      "source": "AABIP",
+      "region": "international",
+      "match": "exact"
+    }
+  ],
+  "mazor": [
+    {
+      "title": "Mazor X Stealth Edition 辅助 OLIF360 病例",
+      "url": "https://www.youtube.com/watch?v=9_Gx4Atxc6s",
+      "kind": "病例讲解",
+      "source": "美敦力",
+      "region": "international",
+      "match": "exact"
+    },
+    {
+      "title": "Mazor X Stealth Edition 导航与定位原理",
+      "url": "https://www.youtube.com/watch?v=DYL7QxcRnBc",
+      "kind": "产品演示",
+      "source": "美敦力",
+      "region": "international",
+      "match": "exact"
+    }
+  ],
+  "rosa": [
+    {
+      "title": "ROSA Knee 膝关节手术机器人介绍",
+      "url": "https://www.bilibili.com/video/BV1sh411h75m/",
+      "kind": "产品演示",
+      "source": "哔哩哔哩",
+      "region": "cn",
+      "match": "exact"
+    },
+    {
+      "title": "ROSA 辅助膝关节置换操作演示",
+      "url": "https://www.youtube.com/watch?v=Ct4ERt82kFU",
+      "kind": "术式演示",
+      "source": "YouTube · Rodriguez-Elizalde 医生",
+      "region": "international",
+      "match": "exact"
+    },
+    {
+      "title": "ROSA Knee 与 OptimiZe 工作流",
+      "url": "https://vimeo.com/1161128894",
+      "kind": "产品演示",
+      "source": "捷迈邦美",
+      "region": "international",
+      "match": "exact"
+    }
+  ],
+  "musa": [
+    {
+      "title": "Microsure MUSA 系列显微手术系统演示",
+      "url": "https://www.youtube.com/watch?v=1EpMs7T34E0",
+      "kind": "产品演示",
+      "source": "YouTube · MUSA 系列",
+      "region": "international",
+      "match": "family"
+    }
+  ],
+  "dvsp": [
+    {
+      "title": "da Vinci SP 单孔系统特点（双语字幕）",
+      "url": "https://www.bilibili.com/video/BV1GU4y197uU/",
+      "kind": "产品演示",
+      "source": "哔哩哔哩",
+      "region": "cn",
+      "match": "exact"
+    },
+    {
+      "title": "da Vinci SP 单孔设备临床使用介绍",
+      "url": "https://www.youtube.com/watch?v=Rya5VR5Zf2Q",
+      "kind": "临床应用讲解",
+      "source": "USA Health",
+      "region": "international",
+      "match": "exact"
+    },
+    {
+      "title": "da Vinci SP 单孔系统介绍",
+      "url": "https://www.youtube.com/watch?v=TGjnb86HndU",
+      "kind": "产品演示",
+      "source": "YouTube",
+      "region": "international",
+      "match": "exact"
+    },
+    {
+      "title": "da Vinci SP 单孔系统原厂视频",
+      "url": "https://www.intuitive.com/en-us/about-us/newsroom/press-resources",
+      "kind": "产品演示",
+      "source": "Intuitive · 找 Da Vinci SP 条目",
+      "region": "international",
+      "match": "exact"
+    }
+  ],
+  "reme": [
+    {
+      "title": "睿米机器人协助医生植入电极",
+      "url": "https://tv.cctv.com/2022/11/18/VIDE81EOPfZcVjFfPEAS9h6Z221118.shtml",
+      "kind": "病例报道",
+      "source": "央视《超级装备》",
+      "region": "cn",
+      "match": "exact"
+    }
+  ],
+  "aqua": [
+    {
+      "title": "AquaBeam 机器人水射流消融工作流",
+      "url": "https://www.youtube.com/watch?v=uIJGzJQNZdY",
+      "kind": "术式动画",
+      "source": "PROCEPT BioRobotics",
+      "region": "international",
+      "match": "exact"
+    },
+    {
+      "title": "Aquablation 实际操作分步讲解（设备代际未标明）",
+      "url": "https://www.youtube.com/watch?v=y9TEp7ah_GM",
+      "kind": "操作教学",
+      "source": "YouTube · 泌尿外科学术视频",
+      "region": "international",
+      "match": "family"
+    }
+  ],
+  "senhance": [
+    {
+      "title": "Senhance 辅助胆囊切除操作",
+      "url": "https://www.sages.org/video/worlds-first-experience-of-the-senhance-surgical-robotic-system-on-cholecystectomy/",
+      "kind": "手术实拍",
+      "source": "SAGES",
+      "region": "international",
+      "match": "exact"
+    },
+    {
+      "title": "Senhance 眼动追踪控制内镜",
+      "url": "https://vimeo.com/190579664",
+      "kind": "操作演示",
+      "source": "Vimeo · Senhance",
+      "region": "international",
+      "match": "exact"
+    }
+  ],
+  "excelsius": [
+    {
+      "title": "ExcelsiusGPS 脊柱导航病例流程",
+      "url": "https://www.youtube.com/watch?v=-hQllMawBUQ",
+      "kind": "病例讲解",
+      "source": "YouTube · Globus Medical",
+      "region": "international",
+      "match": "exact"
+    },
+    {
+      "title": "ExcelsiusGPS 导航平台原理动画",
+      "url": "https://www.youtube.com/watch?v=0SevPxRFsXc",
+      "kind": "产品动画",
+      "source": "Globus Medical",
+      "region": "international",
+      "match": "exact"
+    }
+  ],
+  "tir": [
+    {
+      "title": "天玑骨科机器人的临床手术应用",
+      "url": "https://www.bilibili.com/video/BV19r4y1w7Hn/",
+      "kind": "临床应用讲解",
+      "source": "哔哩哔哩",
+      "region": "cn",
+      "match": "exact"
+    },
+    {
+      "title": "天玑骨科机器人产品与操作展示",
+      "url": "https://www.bilibili.com/video/BV1Rb4y1k7M5/",
+      "kind": "产品报道",
+      "source": "哔哩哔哩 · 机器人在线",
+      "region": "cn",
+      "match": "exact"
+    }
+  ],
+  "dvxi": [
+    {
+      "title": "达芬奇 Xi 机器人系统展示",
+      "url": "https://www.bilibili.com/video/BV1DLUGB6ECj/",
+      "kind": "产品演示",
+      "source": "哔哩哔哩",
+      "region": "cn",
+      "match": "exact"
+    },
+    {
+      "title": "da Vinci Xi 机器人对接操作",
+      "url": "https://www.youtube.com/watch?v=cEE2NWDfXmA",
+      "kind": "操作教学",
+      "source": "YouTube · 对接教学",
+      "region": "international",
+      "match": "exact"
+    },
+    {
+      "title": "da Vinci Xi 手术系统介绍",
+      "url": "https://www.youtube.com/watch?v=pja_n8ThDsU",
+      "kind": "产品演示",
+      "source": "Intuitive Europe",
+      "region": "international",
+      "match": "exact"
+    }
+  ],
+  "iassist": [
+    {
+      "title": "iASSIST Knee 双传感模块膝关节对线技术",
+      "url": "https://zimmerbiomet.tv/videos/1334?version=1678",
+      "kind": "操作教学",
+      "source": "捷迈邦美",
+      "region": "international",
+      "match": "exact"
+    }
+  ]
+}

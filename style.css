@@ -238,3 +238,13 @@ html{scroll-padding-top:var(--site-header-height,86px)}.content-module{scroll-ma
 }
 
 [data-open-item]{cursor:pointer}
+
+.product-videos{margin:24px 0;padding:16px 18px;border:1px solid var(--line);border-radius:12px;background:var(--bg)}
+#detail .product-videos h3{margin:0 0 12px}
+.product-video-group + .product-video-group{margin-top:16px}
+.product-video-group h4{margin:0 0 6px;font-size:15px}
+.product-video-group ul{list-style:none;margin:0;padding:0}
+.product-video-group li{padding:9px 0}
+.product-video-group li + li{border-top:1px solid var(--line)}
+.product-video-group a{color:var(--teal);text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+.product-video-meta{margin-top:4px;color:#526872;font-size:14px}

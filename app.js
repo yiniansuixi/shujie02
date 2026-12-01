@@ -1,4 +1,4 @@
-let data; const modules = {}; let saved;try{saved=JSON.parse(localStorage.getItem('surgscope-saved')||'[]')}catch{saved=[]}const $=s=>document.querySelector(s);const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const uniq=a=>[...new Set(a)];const departments=x=>x.departments||[x.dept];const isChina=x=>x.country.includes('中国');const labels={overview:['GLOBAL PRODUCT ATLAS','全球智能外科产品库'],products:['GLOBAL PRODUCT ATLAS','全球产品图谱'],tech:['TECHNOLOGY FRONTIER','技术前沿'],design:['DESIGN RESEARCH','外科机器人产品设计研究'],pain:['CLINICAL INSIGHTS','从临床痛点发现设计机会']};
+let data; let productVideos; const modules = {}; let saved;try{saved=JSON.parse(localStorage.getItem('surgscope-saved')||'[]')}catch{saved=[]}const $=s=>document.querySelector(s);const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const uniq=a=>[...new Set(a)];const departments=x=>x.departments||[x.dept];const isChina=x=>x.country.includes('中国');const labels={overview:['GLOBAL PRODUCT ATLAS','全球智能外科产品库'],products:['GLOBAL PRODUCT ATLAS','全球产品图谱'],tech:['TECHNOLOGY FRONTIER','技术前沿'],design:['DESIGN RESEARCH','外科机器人产品设计研究'],pain:['CLINICAL INSIGHTS','从临床痛点发现设计机会']};
 const siteHeader = $('body > header');
 function syncHeaderHeight() {
   const height = Math.ceil(siteHeader.getBoundingClientRect().height);
@@ -165,22 +165,40 @@ function renderFeaturedRobot() {
   featured.querySelector('.visual-bottom button').onclick = () => openItem(product.id);
 }
 
+function renderProductVideos(product) {
+  const videos = (productVideos?.[product.id] || []).filter(video => /^https:\/\//.test(video.url));
+  const groups = [['国内平台', 'cn'], ['海外平台', 'international']];
+  const groupsHtml = groups.map(([heading, region]) => {
+    const entries = videos.filter(video => video.region === region);
+    if (!entries.length) return '';
+    return `<div class="product-video-group"><h4>${heading}</h4><ul>${entries.map(video =>
+      `<li><a href="${esc(video.url)}" target="_blank" rel="noopener noreferrer">${esc(video.title)} ↗</a>
+        <div class="product-video-meta">${esc(video.kind)} · ${esc(video.source)}${video.match === 'family' ? ' · 同系列 / 代际参考' : ' · 对应型号'}</div></li>`
+    ).join('')}</ul></div>`;
+  }).join('');
+  const modelNote = videos.length && videos.every(video => video.match === 'family')
+    ? '<p class="coverage-note">该型号的公开视频暂未核实。以下是同系列参考。</p>' : '';
+  return `<section class="product-videos"><h3>手术与产品视频</h3>${modelNote}
+    ${groupsHtml || `<p class="coverage-note">${productVideos ? '暂未核实该型号的公开视频。' : '视频链接暂时无法加载，请刷新后重试。'}</p>`}</section>`;
+}
+
 function renderRobotWorkflow(product) {
   if (product.kind !== '手术机器人') return '';
   const workflow = product.workflow;
   if (!workflow) return '<h3>手术操作流程</h3><p>该型号的操作流程待核实。</p>';
   const steps = workflow.steps.map(([title, description]) =>
     `<li><strong>${esc(title)}</strong><p>${esc(description)}</p></li>`).join('');
-  const links = (workflow.links || []).filter(([,url]) => /^https:\/\//.test(url))
+  const videoUrls = new Set((productVideos?.[product.id] || []).map(video => video.url));
+  const links = (workflow.links || []).filter(([,url]) => /^https:\/\//.test(url) && !videoUrls.has(url))
     .map(([title,url]) => `<li><a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(title)} ↗</a></li>`).join('');
   return `<section class="robot-workflow"><h3>手术操作流程</h3>
     <h4>${esc(workflow.title)}</h4><p>${esc(workflow.note)}</p>
     <p class="coverage-note">用于理解代表性术式与设备分工。具体操作按当地适用范围、产品说明书和专业培训执行。</p>
-    <ol>${steps}</ol><h4>详细流程与教学视频</h4>
-    ${links ? `<ul>${links}</ul>` : '<p>暂未核实该型号的公开视频。下方原始来源可用于核对产品及适用范围。</p>'}</section>`;
+    <ol>${steps}</ol>
+    ${links ? `<h4>流程参考资料</h4><ul>${links}</ul>` : ''}</section>`;
 }
 
-function openItem(id){let x=[...data.products,...data.tech,...data.pain,...(data.design||[])].find(x=>x.id===id);if(!x)return;const prod=!!x.kind;const design=data.design?.includes(x);$('#detail').innerHTML=`<div class="eyebrow">${esc(x.brand||x.tag)}</div><h2>${esc(x.name||x.title)}</h2><span class="pill ${x.status==='研究中'?'research':''}">${esc(x.status)}</span>${prod?` <span class="pill">${esc(x.country)} · ${esc(x.kind)}</span>`:''}${x.images?.length?`<div class="gallery">${x.images.map((im,i)=>`<figure>${zoomableImage(`<img src="${esc(im)}" alt="${esc(x.name)} 产品图片 ${i+1}" onerror="hideZoomImage(this)">`, x.imageCaptions?.[i] || `${x.name} 产品图片 ${i+1}`)}<p hidden class="coverage-note">图片暂时无法加载，可通过下方图源查看。</p><figcaption>${x.imageCaptions?.[i] ? `${esc(x.imageCaptions[i])} · ` : ''}${i+1} / ${x.images.length} · ${x.imageSources?.[i]?`<a href="${esc(x.imageSources[i])}" target="_blank" rel="noopener">图片来源 ↗</a>`:`图片 © ${esc(x.brand)}`}${renderImageLicense(x.imageLicenses?.[i])}</figcaption></figure>`).join('')}</div>`:prod?'<p class="coverage-note">官方图片待核实，暂以可追溯文字资料呈现。</p>':''}<div class="facts"><span>${x.event?'时间节点':'资料日期'}<b>${esc(x.date)}</b></span><span>${x.event?'事件性质':'证据状态'}<b>${esc(x.event||x.status)}</b></span><span>核验日期<b>${data.updated}</b></span></div>${prod?`<h3>01 · 主要原理</h3><p>${esc(x.principle)}</p><h3>02 · 解决的痛点</h3><p>${esc(x.pain)}</p><h3>03 · 多方反馈与证据</h3><p class="coverage-note">区分真实研究、厂商表述和编辑分析，不以推测填充好评或差评。</p><div class="feedback-list">${x.feedback.map(f=>`<article class="feedback-item"><div><b>${esc(f.angle)}</b><span class="pill ${f.tone==='安全信息'?'warning-pill':''}">${esc(f.tone)}</span></div><p>${esc(f.text)}</p>${f.url?`<a href="${esc(f.url)}" target="_blank" rel="noopener">原始证据 ↗</a>`:'<small>未作为已验证的产品评价</small>'}</article>`).join('')}</div>`:`<p>${esc(x.desc)}</p>`}${design&&x.analysis?renderDesignAnalysis(x):`<h3>${prod?'04 · 时间与适用范围':'解读与边界'}</h3><p>${esc(x.detail)}</p>`}${prod?renderRobotWorkflow(x):design&&x.analysis?'':renderFigures(x.figures)}<a href="${esc(x.source)}" target="_blank" rel="noopener">${design?'查看原始资料':'产品 / 事件原始来源'} ↗</a>${prod?'<p class="coverage-note">历史召回仅适用于公告所列部件和版本。上市、扩展适应证和研究节点分开解读。</p>':''}`;$('#modal').showModal()}
+function openItem(id){let x=[...data.products,...data.tech,...data.pain,...(data.design||[])].find(x=>x.id===id);if(!x)return;const prod=!!x.kind;const design=data.design?.includes(x);$('#detail').innerHTML=`<div class="eyebrow">${esc(x.brand||x.tag)}</div><h2>${esc(x.name||x.title)}</h2><span class="pill ${x.status==='研究中'?'research':''}">${esc(x.status)}</span>${prod?` <span class="pill">${esc(x.country)} · ${esc(x.kind)}</span>`:''}${x.images?.length?`<div class="gallery">${x.images.map((im,i)=>`<figure>${zoomableImage(`<img src="${esc(im)}" alt="${esc(x.name)} 产品图片 ${i+1}" onerror="hideZoomImage(this)">`, x.imageCaptions?.[i] || `${x.name} 产品图片 ${i+1}`)}<p hidden class="coverage-note">图片暂时无法加载，可通过下方图源查看。</p><figcaption>${x.imageCaptions?.[i] ? `${esc(x.imageCaptions[i])} · ` : ''}${i+1} / ${x.images.length} · ${x.imageSources?.[i]?`<a href="${esc(x.imageSources[i])}" target="_blank" rel="noopener">图片来源 ↗</a>`:`图片 © ${esc(x.brand)}`}${renderImageLicense(x.imageLicenses?.[i])}</figcaption></figure>`).join('')}</div>`:prod?'<p class="coverage-note">官方图片待核实，暂以可追溯文字资料呈现。</p>':''}<div class="facts"><span>${x.event?'时间节点':'资料日期'}<b>${esc(x.date)}</b></span><span>${x.event?'事件性质':'证据状态'}<b>${esc(x.event||x.status)}</b></span><span>核验日期<b>${data.updated}</b></span></div>${prod?`<h3>01 · 主要原理</h3><p>${esc(x.principle)}</p><h3>02 · 解决的痛点</h3><p>${esc(x.pain)}</p>${renderProductVideos(x)}<h3>03 · 多方反馈与证据</h3><p class="coverage-note">区分真实研究、厂商表述和编辑分析，不以推测填充好评或差评。</p><div class="feedback-list">${x.feedback.map(f=>`<article class="feedback-item"><div><b>${esc(f.angle)}</b><span class="pill ${f.tone==='安全信息'?'warning-pill':''}">${esc(f.tone)}</span></div><p>${esc(f.text)}</p>${f.url?`<a href="${esc(f.url)}" target="_blank" rel="noopener">原始证据 ↗</a>`:'<small>未作为已验证的产品评价</small>'}</article>`).join('')}</div>`:`<p>${esc(x.desc)}</p>`}${design&&x.analysis?renderDesignAnalysis(x):`<h3>${prod?'04 · 时间与适用范围':'解读与边界'}</h3><p>${esc(x.detail)}</p>`}${prod?renderRobotWorkflow(x):design&&x.analysis?'':renderFigures(x.figures)}<a href="${esc(x.source)}" target="_blank" rel="noopener">${design?'查看原始资料':'产品 / 事件原始来源'} ↗</a>${prod?'<p class="coverage-note">历史召回仅适用于公告所列部件和版本。上市、扩展适应证和研究节点分开解读。</p>':''}`;$('#modal').showModal()}
 $('#modal .close').onclick=()=>$('#modal').close();$('#modal').onclick=e=>{if(e.target===$('#modal'))$('#modal').close()};$('#saved').onclick=()=>{if(!modules.products)return;modules.products.showSaved();document.getElementById('products').scrollIntoView({behavior:'instant'})};
 function methodology(){$('#detail').innerHTML=`<div class="eyebrow">EDITORIAL PRINCIPLES</div><h2>资料可查，结论有边界。</h2><h3>覆盖范围</h3><p>${esc(data.catalogNote)}</p><h3>按事件时间排序</h3><p>每条明确是首次上市、地区获批、版本发布或研究进展。同一年和月的记录不虚构具体日期。研究中与历史停产平台明确标识。</p><h3>只保留有产品的分类</h3><p>科室及子方向由产品档案生成；跨科室产品在有来源支持时出现在多个分类中。产品类型及地区切换后，自动隐藏空分类。</p><h3>反馈分层</h3><p>临床研究、医生个体使用报告、厂商主张、监管安全信息分别标注。编辑提出的医院实施问题不会冒充医生差评。没有独立研究、患者反馈或成本数据时明确标为待补充。</p><h3>每周更新</h3><p>产品库通过定期核验更新。首页推荐按已核实的发布或上市日期自动选取。</p>`;$('#modal').showModal()}$('#method').onclick=methodology;$('#method2').onclick=methodology;
 $('#weekly').onclick=()=>{$('#detail').innerHTML=`<div class="eyebrow">CATALOG UPDATE · ${data.updated}</div><h2>本期产品库扩充</h2><div class="facts"><span>产品 / 代际 / 应用<b>${data.products.length} 条</b></span><span>科室分类<b>${uniq(data.products.flatMap(departments)).length} 个</b></span><span>中国及合资条目<b>${data.products.filter(isChina).length} 条</b></span></div><p>覆盖史赛克、强生、Intuitive、美敦力、捷迈邦美、施乐辉，以及微创、天智航、精锋、康多、术锐、威高等国内外厂商。</p><p>${esc(data.catalogNote)}</p><p>产品图谱涵盖历史记录，首页推荐展示最近的已核实发布节点。</p>`;$('#modal').showModal()};document.addEventListener('keydown', e => {
@@ -191,11 +209,18 @@ $('#weekly').onclick=()=>{$('#detail').innerHTML=`<div class="eyebrow">CATALOG U
   section.querySelector('input').focus();
 });
 const moduleKeys = ['products', 'tech', 'pain', 'design'];
-fetch('data.json', { cache: 'no-cache' }).then(response => {
+const catalogRequest = fetch('data.json', { cache: 'no-cache' }).then(response => {
   if (!response.ok) throw new Error('Data request failed');
   return response.json();
-}).then(dataset => {
+});
+const videosRequest = fetch('product-videos.json', { cache: 'no-cache' }).then(response => {
+  if (!response.ok) throw new Error('Video index request failed');
+  return response.json();
+}).catch(() => null);
+
+Promise.all([catalogRequest, videosRequest]).then(([dataset, videos]) => {
   data = dataset;
+  productVideos = videos;
   renderFeaturedRobot();
   for (const key of moduleKeys) {
     modules[key] = createModule(key);
