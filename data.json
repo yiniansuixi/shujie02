@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "products": [
     {
       "id": "cuvis-joint",
@@ -826,6 +826,126 @@
           "url": "https://creativecommons.org/licenses/by/4.0/"
         }
       ]
+    },
+    {
+      "id": "otoarm-otodrive",
+      "name": "OTOARM–OTODRIVE 耳蜗电极进给系统",
+      "brand": "CASCINATION / MED-EL",
+      "country": "瑞士 / 奥地利",
+      "dept": "耳鼻咽喉科",
+      "departments": [
+        "耳鼻咽喉科"
+      ],
+      "sub": [
+        "耳蜗植入"
+      ],
+      "date": "2026-09-08",
+      "event": "加拿大 · 50 例早期临床系列发表",
+      "kind": "手术机器人",
+      "toolType": "机器人平台",
+      "status": "已落地",
+      "principle": "床轨固定的被动支臂 OTOARM 稳定末端器械。术者在显微镜下用五个旋钮调节三向平移及两个角度，再用脚踏控制 OTODRIVE，以预设速度沿所设轴线驱动进给钳。",
+      "desc": "床轨固定的被动支臂 OTOARM 稳定末端器械。术者在显微镜下用五个旋钮调节三向平移及两个角度，再用脚踏控制 OTODRIVE，以预设速度沿所设轴线驱动进给钳。",
+      "pain": "耳蜗电极手动进给容易受手颤、速度波动和轴线偏移影响。支臂稳定器械，电机提供低速匀速进给，术者保留显微观察及随时暂停的控制。术区狭窄、对位不佳和电极屈曲仍可能限制机械进给。",
+      "detail": "用于兼容人工耳蜗电极的置入辅助。多伦多 Sunnybrook 系列使用 MED-EL 电极，未纳入耳蜗畸形或骨化病例。博鳌乐城特许药械目录列出 2024 年 12 月 13 日的获批时间，首次落地医院为博鳌超级医院。加拿大与瑞士资料记录了临床应用；未据此推定当地许可日期。产品商业首发日期待核实。",
+      "features": [
+        "床轨固定及无菌罩",
+        "被动支臂锁定",
+        "三向平移与双角度微调",
+        "脚踏操控电极线性进给"
+      ],
+      "images": [
+        "assets/products/otoarm-otodrive-draped.webp",
+        "assets/products/otoarm-otodrive-alignment.webp",
+        "assets/products/otoarm-otodrive-insertion.webp"
+      ],
+      "imageSources": [
+        "https://journals.sagepub.com/doi/10.1177/19160216261460457#fig3-19160216261460457",
+        "https://journals.sagepub.com/doi/10.1177/19160216261460457#fig4-19160216261460457",
+        "https://journals.sagepub.com/doi/10.1177/19160216261460457#fig6-19160216261460457"
+      ],
+      "imageCaptions": [
+        "Kevin Jer V. David 等，Journal of Otolaryngology – Head & Neck Surgery（2026），图 3。覆有无菌罩的 OTOARM–OTODRIVE 实物与无菌进给钳。 出版原图。",
+        "Kevin Jer V. David 等，Journal of Otolaryngology – Head & Neck Surgery（2026），图 4。术中将支臂移入术区，并通过末端旋钮微调电极进给轴线。 出版原图。",
+        "Kevin Jer V. David 等，Journal of Otolaryngology – Head & Neck Surgery（2026），图 6。显微镜下的电极进给，以及术者处理电极屈曲的术中实拍。 出版原图。"
+      ],
+      "imageLicenses": [
+        {
+          "label": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "label": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "label": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "source": "https://www.medel.pro/precision-tools/ps/precision-surgery/otodrive-otoarm",
+      "feedback": [
+        {
+          "angle": "厂商 / MED-EL",
+          "tone": "设计与操控",
+          "text": "公开资料将 OTOARM 定位为器械稳定与调整支臂，将 OTODRIVE 定位为可控低速进给。MED-EL 的教学说明确认 OTODRIVE 的法定制造商为 CASCINATION，MED-EL 为独家经销商。",
+          "url": "https://es.linkedin.com/posts/medel-latinoamerica_precisiontools-otologicalsurgery-cochlearimplant-activity-7477465581366190080-bWS9"
+        },
+        {
+          "angle": "中国 / 海南博鳌乐城",
+          "tone": "特许临床使用",
+          "text": "目录记录 OTOARM、OTOARM Aligner、CONNECTOR OD、Forceps OD 和 OTODRIVE 联合使用，适用对象为兼容的人工耳蜗电极。此节点适用于乐城特许使用。",
+          "url": "https://www.lczxyf.com/10595/10609/13582.html"
+        },
+        {
+          "angle": "临床 / 加拿大单中心",
+          "tone": "流程与影像复核",
+          "text": "连续 50 例系列中，支臂布置与移入平均 135 秒，安装电极及对位平均 239 秒，实际进给平均 444 秒。33 例有术后影像重建，32 例显示完全置入。研究无同期对照，文章发表时听力保留及言语感知数据尚未完成。",
+          "url": "https://journals.sagepub.com/doi/10.1177/19160216261460457"
+        },
+        {
+          "angle": "临床 / 瑞士匹配队列",
+          "tone": "结局与局限",
+          "text": "26 例电动进给与回顾性匹配手动组比较，置入角度与位置差异无统计学显著性，言语理解结果相近。术前残余听力较好的亚组呈低频阈值改善趋势，未达统计学显著。患者报告结局数据不完整。",
+          "url": "https://doi.org/10.3389/fsurg.2025.1700744"
+        }
+      ],
+      "workflow": {
+        "title": "OTOARM–OTODRIVE 辅助置入耳蜗电极",
+        "note": "按 Sunnybrook 临床系列概括这套独立电极进给配置。显微视野下手动对位，设备负责线性进给，术者负责全程控制。",
+        "steps": [
+          [
+            "准备与选择",
+            "术者确认外科入路、电极兼容性及使用电动进给的条件。床旁团队准备床轨固定件、无菌罩、脚踏、显微镜以及手动进给备用器械。"
+          ],
+          [
+            "固定与显微对位",
+            "床旁团队协助无菌装配并管理台边空间。术者将被动支臂移入术野并锁定，在显微镜下以末端旋钮微调位置和角度。"
+          ],
+          [
+            "平台辅助进给",
+            "术者确认电极对位后控制脚踏，OTODRIVE 以设定速度沿轴线进给。术者持续观察阻力征象或电极屈曲，决定暂停、调整或转用手动，床旁协助手动器械交接。"
+          ],
+          [
+            "复核与撤离",
+            "术者稳定电极并将其与进给钳脱开，确认置入情况。床旁团队移开床轨支臂并协助完成复核、撤场与清点。该病例系列记录了术中 X 线核查。"
+          ]
+        ],
+        "links": [
+          [
+            "同行评审临床系列 · 加拿大 Sunnybrook 单独电极进给配置",
+            "https://journals.sagepub.com/doi/10.1177/19160216261460457"
+          ],
+          [
+            "厂商实操教学视频 · OTOARM 与 OTODRIVE 独立进给配置（训练环境）",
+            "https://es.linkedin.com/posts/medel-latinoamerica_precisiontools-otologicalsurgery-cochlearimplant-activity-7477465581366190080-bWS9"
+          ],
+          [
+            "同行评审临床研究 · 瑞士 OTOARM–OTODRIVE 匹配队列",
+            "https://doi.org/10.3389/fsurg.2025.1700744"
+          ]
+        ]
+      }
     },
     {
       "id": "monarch",
@@ -4965,6 +5085,41 @@
           "url": "assets/research/iotasoft-drive-andersson.jpg",
           "caption": "Andersson 等（2026），图 1。颞骨实验所用 iotaSOFT 进给组件及作者标注，保留出版图。",
           "source": "https://link.springer.com/article/10.1007/s00405-026-10613-1/figures/1",
+          "license": {
+            "label": "CC BY 4.0",
+            "url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "design-otoarm-setup-bedside-access",
+      "title": "耳蜗植入床旁布局：床轨支臂什么时候进场？",
+      "date": "2026-09-08",
+      "tag": "团队与工作流",
+      "status": "临床可行性观察",
+      "desc": "同一套床轨式支臂可在术前预装，也可在电极进给前接入。选择安装节点会改变助手站位、无菌操作及转用手动的成本。",
+      "detail": "David 等，Journal of Otolaryngology – Head & Neck Surgery，2026 年 9 月。",
+      "analysis": {
+        "highlight": "独立床轨夹具允许支臂延迟进场，前段外科操作时可保留助手站位和器械通路。早装可在进入电极步骤时减少现场布置；晚装需要再次接近床轨，团队须留意无菌罩与床单的操作边界。",
+        "evidence": "50 例单中心系列试用了两种安装时机。作者更偏好晚装，以便根据术中通路条件决定是否启用设备。系列总体布置及移入平均 135 ± 37 秒，电极安装及对位平均 239 ± 43 秒。论文未分别报告两组用时、碰撞频率或无菌操作偏差，无法量化哪种进场策略更优。",
+        "application": "同一手术团队在相同模拟术式中交叉试用两种布置。分别计时安装、对位和转用手动，记录助手实际可站区域、换人或移位次数、支臂碰撞及无菌操作偏差。纳入不同身高和经验的床旁人员，再用同类临床病例做前瞻验证。"
+      },
+      "source": "https://journals.sagepub.com/doi/10.1177/19160216261460457",
+      "figures": [
+        {
+          "url": "assets/products/otoarm-otodrive-draped.webp",
+          "caption": "Kevin Jer V. David 等，Journal of Otolaryngology – Head & Neck Surgery（2026），图 3。覆有无菌罩的 OTOARM–OTODRIVE 实物与无菌进给钳。 出版原图。",
+          "source": "https://journals.sagepub.com/doi/10.1177/19160216261460457#fig3-19160216261460457",
+          "license": {
+            "label": "CC BY 4.0",
+            "url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        },
+        {
+          "url": "assets/products/otoarm-otodrive-alignment.webp",
+          "caption": "Kevin Jer V. David 等，Journal of Otolaryngology – Head & Neck Surgery（2026），图 4。术中将支臂移入术区，并通过末端旋钮微调电极进给轴线。 出版原图。",
+          "source": "https://journals.sagepub.com/doi/10.1177/19160216261460457#fig4-19160216261460457",
           "license": {
             "label": "CC BY 4.0",
             "url": "https://creativecommons.org/licenses/by/4.0/"
