@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "products": [
     {
       "id": "cuvis-joint",
@@ -4803,6 +4803,27 @@
   ],
   "tech": [
     {
+      "id": "t-fda-autonomy-remote-benefit-risk",
+      "title": "自主与远程机器人怎么评估？FDA 把“可接管、可降级、可现场处置”放进讨论框架",
+      "date": "2026-11-25",
+      "tag": "监管前沿 · 自主与远程操作",
+      "status": "监管讨论文件",
+      "desc": "FDA 讨论文件将自主任务、远程实时控制、现场团队、网络与传感数据连续性放在同一获益—风险框架中，并公开征求验证证据与风险控制建议。",
+      "detail": "该文件用于讨论和征求反馈，不是草案或最终指南，也不改变现行监管要求。FDA 把自主定义为设备基于当前状态和感知，在无用户干预时执行任务或作出决定；远程操作则指操作者不在患者所在房间内进行实时控制。文件提示需按任务边界、潜在伤害、动态环境适应、控制权转换、自动化偏差、网络性能、传感与影像完整性、网络安全以及现场救援能力分别评价。对产品验证的直接启示是，不只测平均延迟或轨迹误差，还要在链路降级、影像异常、传感漂移、软件或硬件故障、误操作和紧急转换场景下记录发现时间、提示可理解性、接管成功率、停止距离、恢复或转人工时间及患者端团队的处置完成率。FDA 页面显示相关公开研讨会安排在 2026 年 12 月 2–3 日；本条只记录会前讨论文件，后续会议发言不能预先当作监管结论。",
+      "source": "https://www.fda.gov/medical-devices/robotic-medical-devices/evaluating-benefit-risk-robotic-medical-devices-autonomous-or-remote-teleoperation-capabilities",
+      "figures": [
+        {
+          "url": "assets/research/fda-autonomy-remote-robotics.png",
+          "caption": "美国 FDA 机器人医疗器械专题页官方实物拼图，包含手术、介入、采血等真实机器人设备。图像于 2026-12-02 下载，原图未修改。",
+          "source": "https://www.fda.gov/files/robotics-header-image.png",
+          "license": {
+            "label": "FDA 公共领域",
+            "url": "https://www.fda.gov/about-fda/about-website/website-policies#linking"
+          }
+        }
+      ]
+    },
+    {
       "id": "t-smartphone-surgical-demonstrations",
       "title": "用手机采集第一视角缝合演示，能保留哪些动作信息？",
       "date": "2026-11-17",
@@ -5031,6 +5052,32 @@
   ],
   "catalogNote": "收录机器人平台、明确代际/应用及智能辅助工具；持续扩充，非全球穷尽清单。按记录节点从新到旧；月份/年份保持原始精度。同平台不同应用单列，不等于独立硬件数量。",
   "design": [
+    {
+      "id": "design-fda-autonomy-override-local-team",
+      "title": "自主或远程失效时，床旁团队能否看懂状态并及时接管？",
+      "date": "2026-11-25",
+      "tag": "交互与故障恢复",
+      "status": "监管设计议题",
+      "desc": "把控制权、系统能力边界、链路与传感质量、急停和转人工路径同时呈现给远端术者与床旁团队，减少接管延迟和自动化偏差。",
+      "detail": "美国 FDA 机器人医疗器械获益—风险讨论文件，2026 年 11 月。",
+      "analysis": {
+        "highlight": "需要解决的问题是自主功能失效、远端链路降级或影像被破坏后，操作者可能过晚发现异常，床旁人员也可能不知道当前由谁控制以及下一步做什么。界面设计可把控制权归属、任务阶段、感知可信度、连接质量、可用降级模式和现场处置动作做成持续可见的共享状态，并为暂停、急停、恢复和转人工提供明确且相互区分的入口。",
+        "evidence": "FDA 文件把控制转换延迟、自动化偏差、动态环境适应不足、网络可用性、传感和影像依赖、网络安全以及现场人员资质列为待讨论风险，同时提出速度限制、力安全停止、位置监测、训练、人因与可用性工程等潜在控制措施。文件没有给出界面方案、阈值或临床验证结果，相关研讨会在文件发布后举行，因此这些内容属于设计输入和验证问题，不是获批标准。",
+        "application": "建立自主任务正常、感知漂移、视频延迟、链路间歇中断、执行器异常和需要紧急转人工的情景测试。让远端术者与不同经验的床旁人员分别完成异常识别、暂停、接管、急停和人工继续。记录正确识别率、误报警、首次有效动作时间、停止距离、控制权误判、沟通回合、恢复成功率及转换后临床任务完成情况，并在不同网络和光照、噪声、压力条件下复测。"
+      },
+      "source": "https://www.fda.gov/media/196129/download",
+      "figures": [
+        {
+          "url": "assets/research/fda-autonomy-remote-robotics.png",
+          "caption": "美国 FDA 机器人医疗器械专题页官方实物拼图，包含手术、介入、采血等真实机器人设备。图像于 2026-12-02 下载，原图未修改。",
+          "source": "https://www.fda.gov/files/robotics-header-image.png",
+          "license": {
+            "label": "FDA 公共领域",
+            "url": "https://www.fda.gov/about-fda/about-website/website-policies#linking"
+          }
+        }
+      ]
+    },
     {
       "id": "design-robecs-proficiency-console-bedside",
       "title": "从控制台练习到床旁协作：ROBECS 的分阶段训练设计",
