@@ -1,6 +1,125 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "products": [
+    {
+      "id": "ottava",
+      "name": "OTTAVA",
+      "brand": "强生 Johnson & Johnson",
+      "country": "美国",
+      "dept": "普外科",
+      "departments": [
+        "普外科"
+      ],
+      "sub": [
+        "多孔腹腔镜"
+      ],
+      "date": "2026-12-01",
+      "event": "同行评审 · FORTE 首个人体多中心研究发表",
+      "kind": "手术机器人",
+      "toolType": "机器人平台",
+      "status": "已落地",
+      "principle": "四条机械臂集成于标准尺寸手术台，术者在沉浸式控制台主从操控镜头与腕式器械；手术台与机械臂可同步运动，使术中改变患者体位时无需先解除对接。",
+      "pain": "针对外置机械臂占地、患者重新摆位时需要撤机、团队工作流中断和多象限触达等问题；床旁吻合器操作仍由助手承担。",
+      "desc": "四臂手术台一体化软组织机器人。FORTE 研究在 6 个美国中心完成 30 例机器人辅助 Roux-en-Y 胃旁路，首次给出可行性、安全性及分阶段工作流时间。",
+      "detail": "美国 FDA 于 2026-07-22 通过 De Novo 授权，范围为厂商公告列明的 10 项上腹部普外科手术。2026-11-19，Memorial Hermann-Texas Medical Center 成为美国早期准入商业计划首家安装医院，厂商将其界定为商业发布的重要节点；这不同于监管授权。2026-12-01 发表的 FORTE 前瞻性、单臂、6 中心首个人体研究纳入 30 例 Roux-en-Y 胃旁路，全部完成预定机器人步骤且无转为腹腔镜或开腹。研究仅随访 30 天且由厂商资助，不能证明优于现有机器人或传统腹腔镜。",
+      "features": [
+        "手术台集成四臂",
+        "同步台面运动",
+        "多象限软组织操作",
+        "沉浸式控制台",
+        "床旁吻合器协作"
+      ],
+      "images": [
+        "assets/products/ottava-forte-clinical.jpg",
+        "assets/products/ottava-forte-system.jpg",
+        "assets/research/ottava-forte-workflow.jpg"
+      ],
+      "source": "https://www.jnj.com/media-center/press-releases/johnson-johnson-receives-fda-market-authorization-in-the-u-s-for-its-ottava-robotic-surgical-system",
+      "feedback": [
+        {
+          "angle": "同行评审 / FORTE 多中心首个人体研究",
+          "tone": "早期临床证据",
+          "text": "6 个美国中心共 30 例 Roux-en-Y 胃旁路均完成预定机器人步骤，无转腹腔镜或开腹。5/30（16.7%）发生研究者判定与器械或手术相关的并发症；其中两项器械相关事件为浆膜损伤和疑似热损伤，均在术中处理。30 天内无再手术、吻合口漏、狭窄或死亡。",
+          "url": "https://doi.org/10.1007/s11701-026-04208-5"
+        },
+        {
+          "angle": "手术室团队 / 六中心量化记录",
+          "tone": "工作流基线",
+          "text": "平均系统准备 21.6±8.8 分钟、铺单 2.7±1.1 分钟、对接 1.9±1.6 分钟、控制台操作 117.3±37.0 分钟、拆卸 25.3±4.4 分钟；全部病例的胃与小肠离断仍由床旁助手使用腹腔镜吻合器完成。",
+          "url": "https://doi.org/10.1007/s11701-026-04208-5"
+        },
+        {
+          "angle": "医院采用 / 原厂公告",
+          "tone": "商业化进展",
+          "text": "2026-11-19，Memorial Hermann-Texas Medical Center 被公布为美国早期准入商业计划首家安装医院。该节点支持“商业发布”记录，但不代表全面铺货、成本优势或长期临床效果已得到验证。",
+          "url": "https://www.jnjmedtech.com/en-US/news/press-releases/johnson-and-johnson-announces-first-commercial-installation-of-the-ottava-robotic-surgical-system-at-memorial-hermann-health-system/"
+        },
+        {
+          "angle": "证据质量 / 编辑核查",
+          "tone": "局限",
+          "text": "研究为 30 例、单臂、仅 30 天随访，没有腹腔镜或其他机器人对照；所有术者接受专项培训，且研究由厂商资助，多名作者与厂商存在雇佣或顾问关系。结果可支持早期可行性与风险识别，不能推断比较优势、学习曲线、长期结局或成本效果。",
+          "url": "https://doi.org/10.1007/s11701-026-04208-5"
+        }
+      ],
+      "imageSources": [
+        "https://link.springer.com/article/10.1007/s11701-026-04208-5/figures/2",
+        "https://link.springer.com/article/10.1007/s11701-026-04208-5/figures/1",
+        "https://link.springer.com/article/10.1007/s11701-026-04208-5/figures/4"
+      ],
+      "workflow": {
+        "title": "OTTAVA 辅助 Roux-en-Y 胃旁路（FORTE 研究代际）",
+        "note": "对应获 FDA 授权的手术台集成四臂 OTTAVA。控制台术者负责解剖、缝合与重建，机器人执行术者指令；床旁团队负责入路、铺单对接、吻合器离断、换械与应急转换。",
+        "steps": [
+          [
+            "准备与规划",
+            "术者确认适应证和胃旁路策略；麻醉、护理与床旁助手完成患者摆位、系统检查及器械准备。研究中的术者和手术室人员均先接受型号专项培训，并预先规划孔位、四臂分配及床旁吻合器通道。"
+          ],
+          [
+            "建孔、铺单与对接",
+            "术者与床旁团队建立腹腔入路并放置镜头、机器人器械及助手孔。床旁团队为手术台内置机械臂铺单、连接套管并检查体外碰撞和麻醉可达性；该平台无需影像—解剖配准。"
+          ],
+          [
+            "平台辅助执行与床旁协作",
+            "控制台术者操控镜头和腕式器械，完成胃囊制作相关解剖、网膜分离、肠袢测量及胃空肠和空肠空肠吻合的机器人步骤。机器人不自主实施手术，只执行术者输入；床旁助手在全部 30 例中使用腹腔镜吻合器完成胃和小肠离断，并承担吸引、换械与故障响应。"
+          ],
+          [
+            "复核、撤离与结束",
+            "术者复核吻合、止血和组织完整性；床旁团队在确认安全后退出器械、解除对接、收纳机械臂并关闭切口。若出现损伤或平台问题，由术者决定术中修补或转为常规腹腔镜/开腹；FORTE 研究继续随访至术后 30 天。"
+          ]
+        ],
+        "links": [
+          [
+            "同行评审实际病例系列 · FORTE 30 例胃旁路（OTTAVA 授权代际）",
+            "https://doi.org/10.1007/s11701-026-04208-5"
+          ],
+          [
+            "原厂商业安装与临床团队介绍 · Memorial Hermann（OTTAVA 早期准入代际）",
+            "https://www.jnjmedtech.com/en-US/news/press-releases/johnson-and-johnson-announces-first-commercial-installation-of-the-ottava-robotic-surgical-system-at-memorial-hermann-health-system/"
+          ]
+        ]
+      },
+      "imageCaptions": [
+        "FORTE 研究图 2：Roux-en-Y 胃旁路的孔位、OTTAVA 机器人缝合术野及术者控制台真实使用场景；原图未修改。",
+        "FORTE 研究图 1：OTTAVA 手术台集成机械臂、器械及术者控制台实物；原图未修改。",
+        "FORTE 研究图 4：30 例病例的手术及机器人工作流时间分布，作为量化证据补充；原图未修改。"
+      ],
+      "imageLicenses": [
+        {
+          "label": "CC BY-NC-ND 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+        },
+        {
+          "label": "CC BY-NC-ND 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+        },
+        {
+          "label": "CC BY-NC-ND 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+        }
+      ],
+      "releaseDate": "2026-11-19",
+      "releaseEvent": "美国早期准入商业计划首台安装 / 商业发布节点"
+    },
     {
       "id": "cuvis-joint",
       "name": "CUVIS-joint 全膝关节置换机器人",
@@ -1030,90 +1149,6 @@
             "https://www.youtube.com/watch?v=58-kH0LI_jM"
           ]
         ]
-      }
-    },
-    {
-      "id": "ottava",
-      "name": "OTTAVA",
-      "brand": "强生 Johnson & Johnson",
-      "country": "美国",
-      "dept": "普外科",
-      "departments": [
-        "普外科"
-      ],
-      "sub": [
-        "多孔腹腔镜"
-      ],
-      "date": "2026-07-22",
-      "event": "美国 De Novo 授权公告",
-      "kind": "手术机器人",
-      "toolType": "机器人平台",
-      "status": "已落地",
-      "principle": "统一架构将机器人操作与手术台环境整合，采用主从操控器械。",
-      "pain": "面向复杂软组织及多象限手术，减少设备布局与患者接近方面的限制。",
-      "desc": "统一架构将机器人操作与手术台环境整合，采用主从操控器械。",
-      "detail": "已核实 2026-07-22 美国 De Novo 授权公告，涵盖公告所列上腹部普外手术；2026 年第三季度厂商报告已签署首个商业客户。腹股沟疝仍有独立临床试验，不将已获批术式与研发适应证混同。",
-      "features": [
-        "多孔腹腔镜",
-        "来源可追溯"
-      ],
-      "images": [
-        "assets/products/ottava-stable-1.jpg",
-        "assets/products/ottava-stable-2.jpg"
-      ],
-      "source": "https://www.jnj.com/media-center/press-releases/johnson-johnson-receives-fda-market-authorization-in-the-u-s-for-its-ottava-robotic-surgical-system",
-      "feedback": [
-        {
-          "angle": "产品设计 / 厂商资料",
-          "tone": "设计价值",
-          "text": "面向复杂软组织及多象限手术，减少设备布局与患者接近方面的限制。 这是产品目标或技术能力，不代表已经证明优于其他治疗。",
-          "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-receives-fda-market-authorization-in-the-u-s-for-its-ottava-robotic-surgical-system"
-        },
-        {
-          "angle": "医院采用 / 厂商季度披露",
-          "tone": "商业化进展",
-          "text": "2026 年第三季度报告称已签署首个商业客户。商业合同不等同长期临床疗效或成本优势证据。",
-          "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-q3-2026-earnings-ceo-and-cfo-prepared-remarks"
-        },
-        {
-          "angle": "医院与团队 / 编辑分析",
-          "tone": "实施条件",
-          "text": "需要评估适应证、人员培训、配套耗材、消毒与手术室流程；公开采购价和本院成本效果尚未核实。此项为实施评估问题，不是该产品的已证实缺陷。",
-          "url": null
-        },
-        {
-          "angle": "患者结局 / 证据状态",
-          "tone": "待补充",
-          "text": "本轮尚未核实该型号的独立长期比较研究或患者直接反馈；不以厂商宣传代替真实使用评价。",
-          "url": null
-        }
-      ],
-      "imageSources": [
-        "https://www.jnj.com/media-center/press-releases/johnson-johnson-receives-fda-market-authorization-in-the-u-s-for-its-ottava-robotic-surgical-system",
-        "https://www.jnj.com/media-center/press-releases/johnson-johnson-receives-fda-market-authorization-in-the-u-s-for-its-ottava-robotic-surgical-system"
-      ],
-      "workflow": {
-        "title": "多孔软组织腔镜手术",
-        "note": "手术台与机械臂整合是摆位和对接的主要平台差异。阅读时以公开的美国上腹部普外科授权范围为准。",
-        "steps": [
-          [
-            "术前确认术式与团队分工",
-            "根据手术部位和本地适用范围选择入路，团队预先确认控制台、床旁器械交换与麻醉区域各自的空间，明确何时需要转换操作方式。"
-          ],
-          [
-            "建立视野与对接",
-            "术者建立独立的镜头和器械通道。床旁团队确认各机械臂能够接近相应通道，并观察机械臂在体外的活动范围与潜在干涉。"
-          ],
-          [
-            "控制台完成目标术式",
-            "术者在三维视野下操控器械，按具体术式执行组织分离、切除、修补或重建。床旁助手承担吸引、器械更换、物品传递等工作，并与术者持续确认术野状态。"
-          ],
-          [
-            "检查与撤离",
-            "检查目标区域、止血及重建结果，由团队协调退出器械和机械臂，完成后续处理。"
-          ]
-        ],
-        "links": []
       }
     },
     {
@@ -5052,6 +5087,50 @@
   ],
   "catalogNote": "收录机器人平台、明确代际/应用及智能辅助工具；持续扩充，非全球穷尽清单。按记录节点从新到旧；月份/年份保持原始精度。同平台不同应用单列，不等于独立硬件数量。",
   "design": [
+    {
+      "id": "design-ottava-table-integrated-workflow-forte",
+      "title": "把机械臂集成进手术台，是否真的减少工作流中断？",
+      "date": "2026-12-01",
+      "tag": "团队与工作流",
+      "status": "首个人体可行性研究",
+      "desc": "手术台集成四臂与同步台面运动，试图解决外置机械臂占地、患者重新摆位需撤机以及多象限触达造成的流程中断；FORTE 首次公开分阶段工作流时间，但尚无对照。",
+      "detail": "OTTAVA FORTE 前瞻性、单臂、6 中心、30 例 Roux-en-Y 胃旁路研究，2026 年 12 月在线发表。",
+      "analysis": {
+        "highlight": "对应的设计问题不是单纯“机械臂更小”，而是外置推车、手术台、麻醉区和床旁助手同时争夺空间，且患者改变体位常要求先解除对接。OTTAVA 把四臂收进标准尺寸手术台，并让台面与机械臂同步运动，意在保留患者接近通道、减少重新摆位时的断点。控制台与床旁任务仍清晰分离：术者完成机器人解剖和缝合，床旁助手完成吻合器离断、换械和即时处置。",
+        "evidence": "30 例均完成机器人部分且无转换；平均系统准备 21.6±8.8 分钟、铺单 2.7±1.1、对接 1.9±1.6、总对接 124.5±37.0、控制台 117.3±37.0、拆卸 25.3±4.4。研究证明了该架构在受训团队中的可执行性，并给出任务时间基线，但没有记录与外置臂平台相比的占地、碰撞、重新摆位次数或总周转改善，不能把时间结果归因于集成架构。",
+        "application": "后续验证应在同类术式中与外置机械臂平台或常规腹腔镜进行前瞻性比较：用平面定位和视频编码记录设备占地、人员通道宽度、机械臂碰撞/近失误、麻醉接近受阻、重新摆位是否撤机、床旁助手无效动作和沟通回合；同时记录进室至切皮、铺单、对接、控制台、拆卸和房间周转时间。按团队经验分层，并纳入紧急接近患者和转换操作的模拟情景，才能验证“集成”具体解决了哪个流程问题。"
+      },
+      "source": "https://doi.org/10.1007/s11701-026-04208-5",
+      "figures": [
+        {
+          "url": "assets/products/ottava-forte-system.jpg",
+          "caption": "FORTE 研究图 1：四条机械臂收纳并集成于标准尺寸手术台的 OTTAVA 实物，原图未修改。",
+          "source": "https://link.springer.com/article/10.1007/s11701-026-04208-5/figures/1",
+          "license": {
+            "label": "CC BY-NC-ND 4.0",
+            "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+          }
+        },
+        {
+          "url": "assets/products/ottava-forte-clinical.jpg",
+          "caption": "FORTE 研究图 2：孔位、术中机器人缝合和术者控制台的真实使用场景，原图未修改。",
+          "source": "https://link.springer.com/article/10.1007/s11701-026-04208-5/figures/2",
+          "license": {
+            "label": "CC BY-NC-ND 4.0",
+            "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+          }
+        },
+        {
+          "url": "assets/research/ottava-forte-workflow.jpg",
+          "caption": "FORTE 研究图 4：30 例病例分阶段时间数据，可作为后续比较验证的基线，原图未修改。",
+          "source": "https://link.springer.com/article/10.1007/s11701-026-04208-5/figures/4",
+          "license": {
+            "label": "CC BY-NC-ND 4.0",
+            "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+          }
+        }
+      ]
+    },
     {
       "id": "design-fda-autonomy-override-local-team",
       "title": "自主或远程失效时，床旁团队能否看懂状态并及时接管？",
