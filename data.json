@@ -1,6 +1,130 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "products": [
+    {
+      "id": "monarchuro",
+      "name": "MONARCH Platform, Urology",
+      "brand": "强生 Auris / Ethicon",
+      "country": "美国",
+      "dept": "泌尿外科",
+      "departments": [
+        "泌尿外科"
+      ],
+      "sub": [
+        "结石"
+      ],
+      "date": "2026-12-03",
+      "event": "美国商业上市 · UCI Health 完成首批商业病例",
+      "kind": "手术机器人",
+      "toolType": "机器人平台",
+      "status": "已落地",
+      "principle": "三条机器人臂与柔性内镜平台整合：两臂操控输尿管镜及激光/取石篮等逆行器械，第三臂操控经皮柔性吸引导管。术者通过手持控制器管理器械运动与灌注、吸引，并结合电磁引导、直视内镜及按需使用的超声或透视建立经皮肾通路。",
+      "pain": "复杂肾结石可能需要逆行输尿管镜与经皮取石协同，传统流程涉及多套器械、多人交接、经皮穿刺定位、持续视野与液体管理，并带来术者姿势和透视辐射负担。平台把这些控制集中到同一术者，但扩张、换械、能量设备和应急处置仍需床旁团队。",
+      "desc": "面向泌尿系结石的柔性机器人平台，把输尿管镜、经皮电磁引导、激光与取石篮、柔性吸引和液体管理纳入同一手持控制工作流。2026-12-03 在美国商业上市并于 UCI Health 完成首批商业病例。",
+      "detail": "FDA 数据库显示 MONARCH Platform, Urology 于 2022-04-29 以 K213334 获得 510(k) 实质等同决定；当前美国标签覆盖 12 岁及以上青少年与成人，经尿道或经尿道联合经皮路径进入尿路和肾内进行诊断及治疗。2023 年 UCI Health 的首次人体应用属于临床研究，不是商业上市。强生于 2026-12-03 明确宣布美国商业上市，并称 UCI Health 已由 Jaime Landman 与 Roshan Patel 完成首批商业病例；公告没有披露病例数、清石率或并发症，因此不能把“完成首批病例”解释为比较疗效证据。",
+      "features": [
+        "三臂柔性内镜平台",
+        "电磁引导经皮通路",
+        "逆行与经皮联合",
+        "手持控制器",
+        "集成灌注与吸引",
+        "Polyphonic 病例回顾"
+      ],
+      "images": [
+        "assets/products/monarch-urology-controller.jpg",
+        "assets/products/monarch-urology-preclinical-fig2.jpg",
+        "assets/research/monarch-urology-preclinical-workflow.jpg"
+      ],
+      "source": "https://www.jnjmedtech.com/en-US/news/press-releases/johnson-and-johnson-launches-monarch-platform-for-urology-in-the-u-s/",
+      "feedback": [
+        {
+          "angle": "商业状态 / 强生原厂公告",
+          "tone": "美国已上市",
+          "text": "强生于 2026-12-03 明确宣布 MONARCH Urology 在美国商业上市，并称 UCI Health 已完成首批商业病例。公告列出执行医生，但没有病例数量和结局数据；商业可用不等于临床优效。",
+          "url": "https://www.jnjmedtech.com/en-US/news/press-releases/johnson-and-johnson-launches-monarch-platform-for-urology-in-the-u-s/"
+        },
+        {
+          "angle": "监管 / 美国 FDA",
+          "tone": "适用范围",
+          "text": "FDA K213334 的 510(k) 实质等同决定日期为 2022-04-29。当前原厂标签覆盖 12 岁及以上人群，经尿道或经尿道联合经皮路径进入尿道、膀胱、输尿管、肾盏及肾乳头，并可与内镜附件联合进行诊断和治疗。美国以外适用性需按当地注册核对。",
+          "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K213334"
+        },
+        {
+          "angle": "同行评审 / 两中心早期临床研究",
+          "tone": "15 例初步证据",
+          "text": "15 例机器人辅助 mini-PCNL 联合输尿管镜研究中，经皮通路成功率 100%，73.3% 一次穿刺成功；术后 30 天结石体积中位减少 98.8%，以残石 ≤4 mm 定义的清石率为 50.0%，发生 1 例围术期 III 级并发症。样本小、患者异质、无随机对照，且多名作者与厂商存在雇佣或顾问关系。",
+          "url": "https://doi.org/10.1177/08927790261459280"
+        },
+        {
+          "angle": "同行评审 / 动物模型对照",
+          "tone": "设计验证边界",
+          "text": "两名腔内泌尿术者在 12 只猪完成机器人与常规 URS/PCNL 对侧对照；各任务易用性评分无显著差异，未观察到器械相关安全事件，组织学结果相近。模型没有真实结石、每种术式仅由一名术者操作且研究由厂商资助，不能据此证明人体清石效果或学习曲线优势。",
+          "url": "https://doi.org/10.1177/08927790251394635"
+        }
+      ],
+      "imageSources": [
+        "https://journals.sagepub.com/doi/full/10.1177/08927790251394635#fig2-08927790251394635",
+        "https://journals.sagepub.com/doi/full/10.1177/08927790251394635#fig2-08927790251394635",
+        "https://journals.sagepub.com/doi/full/10.1177/08927790251394635#fig1-08927790251394635"
+      ],
+      "workflow": {
+        "title": "MONARCH Urology 机器人辅助 mini-PCNL 联合柔性输尿管镜",
+        "note": "对应 2026 年美国商业上市代际。术者通过手持控制器集中操控逆行内镜、器械、经皮吸引与液路；机器人执行术者输入，不自主决定穿刺或碎石。床旁团队负责无菌装配、通路扩张、能量和器械接续及应急转换。",
+        "steps": [
+          [
+            "准备与规划",
+            "术者结合 CT、结石负荷和解剖选择单纯经尿道 URS 或经尿道联合 mini-PCNL，规划目标肾盏、患者改良仰卧位、影像与能量设备。护理、麻醉和床旁助手确认灌注、吸引、激光、扩张及备用常规器械。"
+          ],
+          [
+            "装配、对接与电磁定位",
+            "床旁团队将柔性输尿管镜装入两条机器人臂，建立经尿道通路并把镜端送至肾盂；布置电磁场发生器并确认镜端和穿刺针的追踪状态。术者在直视内镜下选择目标肾盏，结合电磁界面及按需使用的超声或透视完成穿刺；床旁人员扩张经皮通道并置入鞘管。"
+          ],
+          [
+            "平台辅助碎石与清除",
+            "术者用手持控制器操控输尿管镜、激光光纤、取石篮以及灌注和吸引；第三机器人臂从经皮通路操控柔性吸引导管，与逆行碎石形成联合清除。机器人保持器械姿态并执行控制输入，床旁助手负责激光接续、耗材交换、液体与压力监测以及处理通路问题。"
+          ],
+          [
+            "复核、撤离与结束",
+            "术者系统检查各肾盏、可见残石、出血和外渗，评估是否需要再次碎石或改变路径；团队停止能量与液路、退出机器人器械和鞘管，按临床情况留置支架或引流。若追踪、视野、压力或器械异常，术者决定暂停、改用常规 URS/PCNL 或终止操作。"
+          ]
+        ],
+        "links": [
+          [
+            "同行评审实际病例 · 两中心 15 例 mini-PCNL 联合 URS（MONARCH Urology 临床研究代际）",
+            "https://doi.org/10.1177/08927790261459280"
+          ],
+          [
+            "同行评审教学视频图谱 · 标准化摆位、电磁穿刺、灌注吸引与碎石（MONARCH Urology）",
+            "https://doi.org/10.1089/end.2024.0304"
+          ],
+          [
+            "原厂商业病例公告 · UCI Health 首批商业应用（2026 美国上市代际）",
+            "https://www.jnjmedtech.com/en-US/news/press-releases/johnson-and-johnson-launches-monarch-platform-for-urology-in-the-u-s/"
+          ]
+        ]
+      },
+      "imageCaptions": [
+        "Chi 等（2026）图 2B：MONARCH Urology 手持控制器实拍。为产品卡展示从原图裁切，未改变图中内容。",
+        "Chi 等（2026）图 2：平台在动物模型经皮肾镜流程中的布置、手持控制器实拍及逆行内镜—顺行吸引导管位置示意。原图未修改。",
+        "Chi 等（2026）图 1：机器人与常规 URS、PCNL 对照研究的任务和安全评价流程图。原图未修改。"
+      ],
+      "imageLicenses": [
+        {
+          "label": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "label": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "label": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "releaseDate": "2026-12-03",
+      "releaseEvent": "美国商业上市 / UCI Health 首批商业病例"
+    },
     {
       "id": "ottava",
       "name": "OTTAVA",
@@ -2797,82 +2921,6 @@
       }
     },
     {
-      "id": "monarchuro",
-      "name": "MONARCH Urology",
-      "brand": "强生 Auris / Ethicon",
-      "country": "美国",
-      "dept": "泌尿外科",
-      "departments": [
-        "泌尿外科"
-      ],
-      "sub": [
-        "结石"
-      ],
-      "date": "2022-05-02",
-      "event": "美国泌尿外科获批公告",
-      "kind": "手术机器人",
-      "toolType": "机器人平台",
-      "status": "已落地",
-      "principle": "机器人控制软性内镜与相关器械，协助结石手术的通路建立和操作。",
-      "pain": "改善复杂结石处理中的导航、接近与器械控制。",
-      "desc": "机器人控制软性内镜与相关器械，协助结石手术的通路建立和操作。",
-      "detail": "时间为明确标注的地区或事件节点，并不等于全球首次上市。各代际、软件版本与具体适应证须分别核验。",
-      "features": [
-        "结石",
-        "来源可追溯"
-      ],
-      "images": [
-        "assets/products/monarchuro-1.png"
-      ],
-      "source": "https://www.jnjmedtech.com/en-US/news-events/ethicons-monarch-endoscopic-robotic-platform-receives-fda-510k-clearance-urology",
-      "feedback": [
-        {
-          "angle": "产品设计 / 厂商资料",
-          "tone": "设计价值",
-          "text": "改善复杂结石处理中的导航、接近与器械控制。 这是产品目标或技术能力，不代表已经证明优于其他治疗。",
-          "url": "https://www.jnjmedtech.com/en-US/news-events/ethicons-monarch-endoscopic-robotic-platform-receives-fda-510k-clearance-urology"
-        },
-        {
-          "angle": "医院与团队 / 编辑分析",
-          "tone": "实施条件",
-          "text": "需要评估适应证、人员培训、配套耗材、消毒与手术室流程；公开采购价和本院成本效果尚未核实。此项为实施评估问题，不是该产品的已证实缺陷。",
-          "url": null
-        },
-        {
-          "angle": "患者结局 / 证据状态",
-          "tone": "待补充",
-          "text": "本轮尚未核实该型号的独立长期比较研究或患者直接反馈；不以厂商宣传代替真实使用评价。",
-          "url": null
-        }
-      ],
-      "imageSources": [
-        "https://www.mddionline.com/robotics/j-j-s-monarch-assists-in-kidney-stone-removal"
-      ],
-      "workflow": {
-        "title": "机器人辅助泌尿内镜结石处理",
-        "note": "MONARCH Urology 是泌尿外科应用，链接和术式不沿用 MONARCH 呼吸介入模块。",
-        "steps": [
-          [
-            "定位结石并选择通路",
-            "根据影像和可用器械确认结石位置、目标通路和相应术式。"
-          ],
-          [
-            "建立通路与内镜视野",
-            "团队完成患者和设备准备，医生在可视条件下控制柔性镜体。根据术式确认通路及相关影像信息。"
-          ],
-          [
-            "定位、处理及复查",
-            "通过机器人稳定操控镜体，使术者能够定位目标并使用相容工具处理结石，检查可见残留和视野状态。"
-          ],
-          [
-            "撤离与术后交接",
-            "按临床需要完成器械退出、记录结石处理情况及后续安排。"
-          ]
-        ],
-        "links": []
-      }
-    },
-    {
       "id": "yuanhua",
       "name": "骨圣元化 膝关节机器人",
       "brand": "元化智能 / 骨圣元化",
@@ -5333,6 +5381,50 @@
           "url": "assets/research/ergo-console-posture-restaino.jpg",
           "caption": "Restaino 等，Surgery（2026），图 3。控制台坐姿及术中站姿的实拍示例，标记来自原论文。原图未修改。",
           "source": "https://doi.org/10.1016/j.surg.2025.110049",
+          "license": {
+            "label": "CC BY 4.0",
+            "url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "design-monarch-urology-integrated-single-surgeon-control",
+      "title": "一只手柄同时管内镜、取石器械和液路，能减少多少床旁交接？",
+      "date": "2026-02-10",
+      "tag": "团队与工作流",
+      "status": "动物模型对照研究",
+      "desc": "MONARCH Urology 把逆行输尿管镜、激光与取石篮、经皮柔性吸引和灌注—吸引集中到同一手持控制器，试图减少多设备切换和术者之间的控制交接。",
+      "detail": "Chi 等，Journal of Endourology，机器人与常规 URS/PCNL 动物模型对照研究；2026-02-10 在线发表。",
+      "analysis": {
+        "highlight": "传统联合经皮—逆行肾内手术通常需要分别操控输尿管镜、经皮镜、碎石、吸引和液路，关键动作跨设备与人员交接。该设计用两条机器人臂控制逆行内镜和器械、第三臂控制经皮吸引导管，并让术者通过一只手持控制器切换器械与液路；电磁界面把镜端与穿刺针的相对方向带入经皮通路建立。它解决的是控制分散和姿势负担，不会替代床旁扩张、换械、监测或临床决策。",
+        "evidence": "两名腔内泌尿术者在 12 只猪中完成 6 组 URS 和 6 组 PCNL 的机器人—常规对侧比较，使用机器人前约接受 3 小时培训。机器人与常规组各任务易用性评分均无显著差异，未观察到术中器械相关安全事件，造影外渗和盲法组织学评价也未见有临床意义差异。研究没有真实结石，每种术式仅由一名术者完成，主观易用性量表为 1–4 分，且由厂商资助，因此只能支持早期可执行性和安全设计输入。",
+        "application": "人体形成性和总结性验证应把“单术者集中控制”拆成可测任务：记录控制模式误选、器械切换次数、床旁请求和口头确认回合、助手无效动作、手柄握持负荷、视线转移、穿刺尝试、透视剂量、液体进出差、肾内压力、碎石与清石时间及残石体积。另设置追踪漂移、吸引堵塞、过压、激光故障和紧急转常规器械场景，测量识别、暂停、床旁接管和恢复时间。"
+      },
+      "source": "https://doi.org/10.1177/08927790251394635",
+      "figures": [
+        {
+          "url": "assets/products/monarch-urology-controller.jpg",
+          "caption": "Chi 等（2026）图 2B：术者双手握持 MONARCH Urology 控制器的实拍；从 CC BY 4.0 原图裁切展示，未改变图中内容。",
+          "source": "https://journals.sagepub.com/doi/full/10.1177/08927790251394635#fig2-08927790251394635",
+          "license": {
+            "label": "CC BY 4.0",
+            "url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        },
+        {
+          "url": "assets/products/monarch-urology-preclinical-fig2.jpg",
+          "caption": "Chi 等（2026）图 2：动物模型 PCNL 系统布局、控制器实拍及双通路器械位置示意，原图未修改。",
+          "source": "https://journals.sagepub.com/doi/full/10.1177/08927790251394635#fig2-08927790251394635",
+          "license": {
+            "label": "CC BY 4.0",
+            "url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        },
+        {
+          "url": "assets/research/monarch-urology-preclinical-workflow.jpg",
+          "caption": "Chi 等（2026）图 1：机器人与常规 URS、PCNL 的成对任务和安全评价流程，原图未修改。",
+          "source": "https://journals.sagepub.com/doi/full/10.1177/08927790251394635#fig1-08927790251394635",
           "license": {
             "label": "CC BY 4.0",
             "url": "https://creativecommons.org/licenses/by/4.0/"
