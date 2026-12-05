@@ -1,6 +1,125 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "products": [
+    {
+      "id": "mira-mini-ras",
+      "name": "MIRA Surgical System",
+      "brand": "Virtual Incision",
+      "country": "美国",
+      "dept": "普外科",
+      "departments": [
+        "普外科",
+        "妇科"
+      ],
+      "sub": [
+        "单孔腹腔镜",
+        "结直肠",
+        "良性子宫切除"
+      ],
+      "date": "2026-12-04",
+      "event": "美国最终规则 · 类别正式编入 21 CFR 878.4962（非新获批）",
+      "kind": "手术机器人",
+      "toolType": "机器人平台",
+      "status": "已落地",
+      "principle": "约 2 磅重的可灭菌 Minibot 经手助切口进入充气腹腔，两条带腕式末端的电机驱动臂和可关节运动的摄像头在体内形成三角操作。Minibot 通过床轨支撑臂定位，术者在开放式控制台用手控器和脚踏主从操控；配套推车承载控制、成像和电外科连接。",
+      "pain": "传统大型软组织机器人需要专用空间、外置多臂布置和较长的移机、铺单与对接流程。MIRA 把驱动臂移入腹腔，减少床旁外部运动部件和臂间碰撞，并可在普通手术间移动；代价是仍需手助切口、辅助孔、床旁器械和按象限调整支撑臂，不能把“小型化”直接等同于更小切口或更短总手术时间。",
+      "desc": "美国台面安装的小型软组织机器人。FDA 于 2026-12-04 将其 De Novo 建立的通用类别正式编入 21 CFR 878.4962；这是监管分类成文化，不是新的产品许可或上市事件。",
+      "detail": "FDA 于 2024-02-23 通过 DEN230025 对 MIRA 作出 De Novo Class II 决定，初始适用范围为成人结肠切除；厂商于次日宣布通过 First Access Program 启动美国商业化。2026-08-20 的 K260817 将良性子宫切除纳入美国适用范围，但厂商同时说明妇科商业供应时间尚待公布。2026-12-04 生效的最终规则把该通用器械类别正式写入 21 CFR 878.4962，追溯适用日期仍为 2024-02-23，因此不是又一次获批。美国以外的适用性和供应状态需按当地注册核对。",
+      "features": [
+        "体内双臂三角化",
+        "床轨固定 Minibot",
+        "开放式控制台",
+        "可灭菌重复使用主体",
+        "普通手术间部署",
+        "结肠切除与良性子宫切除"
+      ],
+      "images": [
+        "assets/products/mira-spacemira-iss.jpg"
+      ],
+      "source": "https://www.federalregister.gov/documents/2026/12/04/2026-24602/medical-devices-general-and-plastic-surgery-devices-classification-of-the-table-mounted-miniaturized",
+      "feedback": [
+        {
+          "angle": "监管 / 美国 FDA 最终规则",
+          "tone": "类别成文化，不是新获批",
+          "text": "FDA 最终规则自 2026-12-04 生效，将“台面安装的小型电机驱动手术系统”列入 Class II 特殊控制并新增 21 CFR 878.4962；分类实际适用日期仍是 MIRA De Novo 决定日 2024-02-23。特殊控制覆盖代表性临床数据、转换与器械相关不良事件、动物试验、专项培训、人因验证、软件、电气、机械、生物相容性、无菌和标签等要求。",
+          "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24602/medical-devices-general-and-plastic-surgery-devices-classification-of-the-table-mounted-miniaturized"
+        },
+        {
+          "angle": "同行评审 / 三中心结肠切除 IDE 研究",
+          "tone": "30 例早期临床证据",
+          "text": "30 例（左、右结肠切除各 15 例）中，预定机器人步骤全部完成，无转开腹、术中或器械相关不良事件；中位总手术时间 146 分钟、控制台 70 分钟，住院中位 2 天。轻度和重度并发症率分别为 26.7% 和 3.3%。研究为单臂、高经验中心、短期随访，不能证明优于腹腔镜或大型机器人。",
+          "url": "https://doi.org/10.1097/DCR.0000000000003249"
+        },
+        {
+          "angle": "同行评审 / 良性子宫切除 IDE 研究",
+          "tone": "35 例扩展适用范围证据",
+          "text": "35 例良性子宫切除中 34 例完成机器人阴道残端关闭，1 例因技术故障转腹腔镜；平均手术 141.8 分钟、估计失血 52.6 mL、术后住院 5.0 小时。共报告 10 项事件，其中 2 项术中器械相关，未见 III 级及以上事件。研究非随机、病例经过选择、随访短，且多名作者与厂商存在雇佣或顾问关系。",
+          "url": "https://doi.org/10.1007/s11701-026-04078-x"
+        },
+        {
+          "angle": "产品设计 / 小型化与手术室工作流",
+          "tone": "设计意图尚需比较验证",
+          "text": "把电机和双臂放入腹腔可减少床旁外置臂碰撞，床轨支撑臂和可移动推车支持跨手术间部署。现有研究证明受训团队能够完成指定步骤，但没有与大型平台前瞻性比较占地、移机、铺单、对接、患者接近、周转时间、总体成本或术者人体工学。",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11250098/"
+        },
+        {
+          "angle": "远程操作 / 改型研究系统",
+          "tone": "研究阶段，不在商业标签内",
+          "text": "2026 年研究用降低本体延迟的改型 MIRA，在相距 1096 km 的两所大学医院间完成 12 例尸体胆囊切除和 14 例右半结肠解剖；总延迟被设置为 78–378 ms。该研究支持受控网络下的可行性探索，不代表商业 MIRA 已获远程手术许可，也不能外推至活体临床安全性。",
+          "url": "https://doi.org/10.1097/SLA.0000000000007178"
+        }
+      ],
+      "imageSources": [
+        "https://commons.wikimedia.org/wiki/File:NASA_Astronaut_Loral_O%27Hara_Holds_Robotic_Surgery_Device_(iss070e097708).jpg"
+      ],
+      "workflow": {
+        "title": "MIRA 辅助结肠切除（美国商业 colectomy 代际）",
+        "note": "术者在开放式控制台操控体内双臂与摄像头，机器人只执行输入。床旁团队负责手助切口、辅助孔、Minibot 装配与重定位、腹腔镜辅助步骤、标本处理及应急转换；该代际不需要影像—患者配准。",
+        "steps": [
+          [
+            "准备与规划",
+            "术者确认结肠病变、切除范围和体位，规划脐周手助切口及与目标侧相隔约 10–12 cm 的 12 mm 助手孔。护理和床旁团队完成 Minibot、摄像头、灭菌托盘、床轨支撑臂、能量和备用腹腔镜器械检查。"
+          ],
+          [
+            "建孔、装配与指向",
+            "建立气腹后，床旁团队固定床轨支撑臂，在直视下由手助口送入 Minibot 和摄像头并连接支撑臂，展开体内双臂、确认器械全程可见和目标象限可达。系统没有影像配准；跨象限时由团队调整患者体位和支撑臂指向。"
+          ],
+          [
+            "平台辅助解剖与床旁协作",
+            "控制台术者操控抓持、牵引、剪切和单双极能量完成结肠暴露与主要游离，摄像头由术者控制。床旁助手经辅助孔吸引、牵拉、使用夹闭或吻合器，并在需要时更换末端、重新定位 Minibot 或处理能量和视野问题。"
+          ],
+          [
+            "复核、退出与结束",
+            "术者复核游离范围、止血、热损伤和邻近结构；床旁团队在直视下收拢并退出 Minibot，完成标本取出及方案规定的离断、吻合和切口关闭。出现技术故障、不可达或安全疑虑时，由术者决定转常规腹腔镜或开腹。"
+          ]
+        ],
+        "links": [
+          [
+            "同行评审实际病例系列与视频摘要 · 30 例结肠切除（MIRA colectomy 代际）",
+            "https://doi.org/10.1097/DCR.0000000000003249"
+          ],
+          [
+            "SAGES 实际术式教学视频 · Pfannenstiel 切口右半结肠切除（MIRA colectomy 代际）",
+            "https://www.sages.org/video/right-colectomies-via-a-pfannenstiel-incision-using-the-mira-surgical-system/"
+          ],
+          [
+            "SAGES 产品与临床介绍视频 · MIRA（2024 colectomy 代际）",
+            "https://www.sages.org/video/mira-virtualincision/"
+          ]
+        ]
+      },
+      "imageCaptions": [
+        "NASA 宇航员 Loral O’Hara 在国际空间站手持用于技术演示的 spaceMIRA 实物。它是 MIRA 的太空研究适配版本，不是美国商业临床配置；照片缩放并移除 EXIF，画面内容未改动。"
+      ],
+      "imageLicenses": [
+        {
+          "label": "NASA / 美国公共领域",
+          "url": "https://commons.wikimedia.org/wiki/File:NASA_Astronaut_Loral_O%27Hara_Holds_Robotic_Surgery_Device_(iss070e097708).jpg#Licensing"
+        }
+      ],
+      "releaseDate": "2024-02-24",
+      "releaseEvent": "美国 First Access 商业化启动公告（成人结肠切除）"
+    },
     {
       "id": "monarchuro",
       "name": "MONARCH Platform, Urology",
@@ -4886,6 +5005,27 @@
   ],
   "tech": [
     {
+      "id": "t-fda-table-mounted-mini-ras-classification",
+      "title": "小型机器人写进 21 CFR：FDA 要求把培训、人因和术后监测一起验证",
+      "date": "2026-12-04",
+      "tag": "监管前沿 · 小型软组织机器人",
+      "status": "美国最终规则",
+      "desc": "FDA 将台面安装的小型电机驱动手术系统正式列为 Class II，并把代表性临床证据、转换和器械事件、动物试验、专项培训、人因、软件及机械电气性能列入特殊控制。",
+      "detail": "最终规则新增 21 CFR 878.4962，自 2026-12-04 生效，但分类追溯适用于 2024-02-23 的 MIRA De Novo 决定，因此不构成 MIRA 的新获批或新品发布。规则把系统定义为通过手术台安装的患者—器械接口，将小型有效部件置入体腔并操控其器械臂的软硬件系统。除代表性患者的临床验证外，客观指标需报告转开腹、器械相关事件及严重程度、原因和结局；动物试验需覆盖全部预期任务、急慢性组织学和周围组织检查。厂商还必须建立涵盖装配、使用、关机、故障和紧急事件的专项培训，只向持续实施该培训的机构供应，并完成所有使用环境的人因验证。对设计团队而言，分类路径已经把“小型、便携”转化为可验证要求：移动和快速装配不能牺牲无菌、器械控制、热损伤防护、状态提示、故障恢复及床旁接管。",
+      "source": "https://www.federalregister.gov/documents/2026/12/04/2026-24602/medical-devices-general-and-plastic-surgery-devices-classification-of-the-table-mounted-miniaturized",
+      "figures": [
+        {
+          "url": "assets/products/mira-spacemira-iss.jpg",
+          "caption": "NASA 宇航员 Loral O’Hara 在国际空间站手持 spaceMIRA 研究型硬件，展示该类别小型体内机器人部件的真实尺度。spaceMIRA 不是商业临床配置；原照片缩放并移除 EXIF。",
+          "source": "https://commons.wikimedia.org/wiki/File:NASA_Astronaut_Loral_O%27Hara_Holds_Robotic_Surgery_Device_(iss070e097708).jpg",
+          "license": {
+            "label": "NASA / 美国公共领域",
+            "url": "https://commons.wikimedia.org/wiki/File:NASA_Astronaut_Loral_O%27Hara_Holds_Robotic_Surgery_Device_(iss070e097708).jpg#Licensing"
+          }
+        }
+      ]
+    },
+    {
       "id": "t-fda-autonomy-remote-benefit-risk",
       "title": "自主与远程机器人怎么评估？FDA 把“可接管、可降级、可现场处置”放进讨论框架",
       "date": "2026-11-25",
@@ -5706,6 +5846,32 @@
           ]
         ]
       }
+    },
+    {
+      "id": "design-mira-internal-triangulation-workflow",
+      "date": "2024-07-13",
+      "tag": "团队与工作流",
+      "status": "三中心前瞻性 IDE 研究",
+      "title": "把电机和机械臂移进腹腔，外部空间真的会更从容吗？",
+      "desc": "MIRA 用床轨支撑臂固定约 2 磅 Minibot，让双臂和摄像头在体内三角化，意在减少外置机械臂占地、臂间碰撞和专用手术间依赖；30 例结肠切除证明流程可执行，但尚未比较空间和周转收益。",
+      "detail": "2024 年发表的三中心、30 例前瞻性单臂 IDE 研究记录了 MIRA 结肠切除工作流；2026 年 FDA 最终规则又把培训、人因验证和紧急处置列为该类设备的特殊控制。",
+      "analysis": {
+        "highlight": "对应的设计问题是大型机器人在床旁占用通道、外臂互相碰撞、设备难以在不同手术间快速调配。MIRA 把电机、双臂和摄像头送入腹腔，只在床边保留被动支撑臂和线缆；开放式控制台让术者保留对手术室的外围视野。空间简化同时把新任务转移给床旁团队：手助口装配、体内展开、器械始终可见、支撑臂重指向、可重复使用主体再处理以及故障后快速退出。",
+        "evidence": "30 例左右结肠切除全部完成预定机器人解剖，无转开腹，机器人控制台时间中位 70 分钟、总手术时间中位 146 分钟；所有术者接受统一 1.5 天培训。结果支持受训团队的可执行性，但研究没有大型机器人或腹腔镜对照，也没有量化设备占地、人员路径、外臂碰撞、移机和房间周转，因此尚不能证明“小型化”改善整体效率或人体工学。",
+        "application": "验证应在相同手术间和同类结肠病例中比较 MIRA、大型多臂平台和腹腔镜：测量设备投影面积、患者四侧可达通道、人员路径交叉、碰撞与近失误、移机/铺单/装配/撤机时间、支撑臂重新指向次数及床旁助手任务负荷。形成性测试加入器械离开视野、支撑臂松动、线缆受限、能量故障和紧急转腹腔镜场景；总结性验证按 FDA 最终规则记录错误识别、停止、退出和接管时间。"
+      },
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11250098/",
+      "figures": [
+        {
+          "url": "assets/products/mira-spacemira-iss.jpg",
+          "caption": "NASA 宇航员 Loral O’Hara 手持 spaceMIRA 实物，直观呈现体内机器人主体的尺度。它是太空研究适配版本而非商业临床配置；原照片缩放并移除 EXIF。",
+          "source": "https://commons.wikimedia.org/wiki/File:NASA_Astronaut_Loral_O%27Hara_Holds_Robotic_Surgery_Device_(iss070e097708).jpg",
+          "license": {
+            "label": "NASA / 美国公共领域",
+            "url": "https://commons.wikimedia.org/wiki/File:NASA_Astronaut_Loral_O%27Hara_Holds_Robotic_Surgery_Device_(iss070e097708).jpg#Licensing"
+          }
+        }
+      ]
     },
     {
       "id": "design-9",
