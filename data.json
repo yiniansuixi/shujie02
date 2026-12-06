@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "products": [
     {
       "id": "mira-mini-ras",
@@ -850,7 +850,7 @@
       "principle": "三维视觉与主从控制的四臂系统，将医生动作映射到体内器械。",
       "pain": "改善狭窄腔体中的观察、缝合及精细操作。",
       "desc": "三维视觉与主从控制的四臂系统，将医生动作映射到体内器械。",
-      "detail": "微创机器人于 11 月 24 日披露图迈腔镜机器人全球商业订单累计突破 400 台。订单量与已装机、已手术数量分别理解。中国多孔平台于 2022 年 1 月披露 NMPA 获批，远程手术系统于 2025 年 4 月 21 日另获中国批准。美国佛罗里达 2026 年 10 月 25 日跨院前列腺切除由 FDA IDE 临床研究支持。2026 年 11 月中国转载报道对应该 10 月病例。",
+      "detail": "微创机器人于 11 月 24 日披露图迈腔镜机器人全球商业订单累计突破 400 台。订单量与已装机、已手术数量分别理解。中国多孔平台于 2022 年 1 月披露 NMPA 获批，远程手术系统于 2025 年 4 月 21 日另获中国批准。美国佛罗里达 2026 年 10 月 25 日跨院前列腺切除由 FDA IDE 临床研究支持。埃及国家信息服务机构于 2026 年 12 月 5 日记录 Nasser Institute Hospital 使用图迈完成该院首例机器人辅助前列腺肿瘤切除；这属于医院部署和首例应用，不是新品发布、当地监管批准或比较疗效证据。",
       "features": [
         "多孔腹腔镜",
         "来源可追溯"
@@ -860,6 +860,12 @@
       ],
       "source": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1124/2026112401480_c.pdf",
       "feedback": [
+        {
+          "angle": "医院应用 / 埃及 Nasser Institute",
+          "tone": "2026-12-05 首例应用，不是新品发布",
+          "text": "埃及国家信息服务机构依据卫生部信息记录：Nasser Institute Hospital 使用图迈完成该院首例机器人辅助前列腺肿瘤切除，手术由 Ain Shams University 泌尿外科团队监督，并有 Johns Hopkins 微创与机器人外科培训人员参与。公开信息没有给出具体术式版本、手术时间、失血、并发症或随访结果，也未证明该事件代表埃及全国首次获批或全面商业供应。",
+          "url": "https://sis.gov.eg/en/media-center/news/health-minister-witnesses-first-robot-assisted-prostate-surgery-at-nasser-institute/"
+        },
         {
           "angle": "厂商 / 交易所披露",
           "tone": "市场采用",
@@ -946,7 +952,9 @@
           "label": "CC BY 4.0",
           "url": "https://creativecommons.org/licenses/by/4.0/"
         }
-      ]
+      ],
+      "releaseDate": "2022-01-27",
+      "releaseEvent": "中国获批上市并宣布商业可用（原厂公告）"
     },
     {
       "id": "ssi-mantra3",
@@ -2372,7 +2380,7 @@
         "三维视觉",
         "人体工学"
       ],
-      "detail": "该日期为初始 FDA 获批节点；并非中国上市日期。力反馈适用于特定器械和适应证，不等同于还原全部组织触觉；临床使用应查阅当前说明书。",
+      "detail": "2024-03-14 同时包含两个性质不同的美国节点：FDA 510(k) 许可，以及厂商宣布向少量参与开发或机器人项目成熟的美国客户启动初始供应；后者仍处于分阶段导入，不等于全球广泛上市。力反馈仅适用于相容器械和获准适应证，不等同于还原全部组织触觉。Mater Hospital Springfield 于 2026-12-02 公布澳大利亚公立医疗体系首例 da Vinci 5 泌尿外科手术：一例前列腺癌根治性前列腺切除；该医院病例是区域部署和实际应用，不是新品发布或新增监管批准。",
       "images": [
         "assets/products/dv5-1.jpg",
         "assets/products/dv5-2.jpg",
@@ -2389,9 +2397,21 @@
       "pain": "改善腔镜器械操控、受力感知及控制台人体工学。",
       "feedback": [
         {
+          "angle": "医院实病例 / 澳大利亚 Mater Hospital Springfield",
+          "tone": "2026-12-02 医院公告 · 公立患者首例",
+          "text": "Mater 公布澳大利亚公立医疗体系首例 da Vinci 5 泌尿外科手术，为前列腺癌患者实施根治性前列腺切除；同时说明该设备此前也用于院内私立患者。医院报道包含患者恢复体验，但未给出手术时长、失血量、住院天数或并发症的病例级数据，医生所称效率提高 10%–20% 也未附比较方法，因此只能作为实际部署和用户反馈，不能据此推断优效。",
+          "url": "https://www.mater.org.au/about-us/news/mater-news/2026/december/australia-first-public-robotic-surgery-at-mater-springfield"
+        },
+        {
+          "angle": "产品发布 / Intuitive 原厂公告",
+          "tone": "美国分阶段初始供应",
+          "text": "Intuitive 在 2024-03-14 FDA 许可公告中同时说明，da Vinci 5 初期仅向参与开发或机器人项目成熟的少量美国客户供应，并在扩大商业导入前继续收集使用数据。该商业化节点与同日 FDA 许可分别记录，不把许可本身当作发布。",
+          "url": "https://isrg.intuitive.com/news-releases/news-release-details/intuitive-announces-fda-clearance-fifth-generation-robotic"
+        },
+        {
           "angle": "产品设计 / 厂商资料",
           "tone": "设计价值",
-          "text": "改善腔镜器械操控、受力感知及控制台人体工学。 这是产品目标或技术能力，不代表已经证明优于其他治疗。",
+          "text": "可调控制台支持更直立坐姿，部分相容器械提供力感知；集成气腹与电外科设置旨在减少术者离开控制台或床旁重复调节。厂商临床前任务称力反馈最多减少 43% 组织受力，但未公开足以判断临床结局差异的完整试验设计，因此不能外推为组织损伤或并发症下降。",
           "url": "https://isrg.intuitive.com/news-releases/news-release-details/intuitive-announces-fda-clearance-fifth-generation-robotic"
         },
         {
@@ -2408,38 +2428,63 @@
         }
       ],
       "imageSources": [
-        "https://isrg.intuitive.com/news-releases/news-release-details/intuitive-announces-fda-clearance-fifth-generation-robotic",
-        "https://isrg.intuitive.com/news-releases/news-release-details/intuitive-announces-fda-clearance-fifth-generation-robotic",
-        "https://isrg.intuitive.com/news-releases/news-release-details/intuitive-announces-fda-clearance-fifth-generation-robotic"
+        "https://www.intuitive.com/en-us/about-us/newsroom/press-resources",
+        "https://www.intuitive.com/en-us/about-us/newsroom/press-resources",
+        "https://www.intuitive.com/en-us/about-us/newsroom/press-resources"
       ],
       "workflow": {
-        "title": "多孔软组织腔镜手术",
-        "note": "部分相容器械具备力反馈。实际使用需核对配置，力反馈可以增加受力感知信息，术者仍需结合视野判断。",
+        "title": "da Vinci 5 多孔机器人辅助根治性前列腺切除",
+        "note": "对应 Mater 公布的澳大利亚公立患者应用场景。术者在控制台直接操控镜头和腕式器械，机器人只执行输入；床旁团队负责摆位、建孔、对接、换械、吸引、标本与故障转换。部分相容器械具备力反馈，术者仍需结合三维视野和组织反应判断。",
         "steps": [
           [
             "术前确认术式与团队分工",
-            "根据手术部位和本地适用范围选择入路，团队预先确认控制台、床旁器械交换与麻醉区域各自的空间，明确何时需要转换操作方式。"
+            "术者依据分期、影像和本地适用范围确认机器人辅助根治性前列腺切除方案；麻醉、护理与床旁助手核对患者体位、孔位、能量、吻合与备用腹腔镜器械，并预留麻醉和紧急接近通道。"
           ],
           [
             "建立视野与对接",
-            "术者建立独立的镜头和器械通道。床旁团队确认各机械臂能够接近相应通道，并观察机械臂在体外的活动范围与潜在干涉。"
+            "床旁团队建立镜头和器械通道、将患者推车对接并装入内镜及器械；术者在控制台确认三维视野、各臂分工和活动范围。平台无需影像—患者配准，但团队须复核臂间干涉、患者压力点和助手通道。"
           ],
           [
             "控制台完成目标术式",
-            "术者在三维视野下操控器械，按具体术式执行组织分离、切除、修补或重建。床旁助手承担吸引、器械更换、物品传递等工作，并与术者持续确认术野状态。"
+            "术者在三维视野下控制镜头与腕式器械完成前列腺周围分离、血管蒂处理、尿道离断和膀胱尿道吻合；相容器械可传回受力信息。机器人保持器械姿态并执行输入，床旁助手负责吸引、换械、夹闭、标本袋及能量设备接续。"
           ],
           [
             "检查与撤离",
-            "检查目标区域、止血及重建结果，由团队协调退出器械和机械臂，完成后续处理。"
+            "术者复核止血、吻合完整性及邻近结构，床旁团队完成试漏、标本取出、器械清点、解除对接与切口关闭。发生设备故障、出血或无法安全推进时，由术者决定暂停、床旁接管或转换腹腔镜/开放手术。"
           ]
         ],
         "links": [
           [
-            "Intuitive · da Vinci 5 系统与控制台视频",
+            "医疗机构实际病例 · 澳大利亚公立患者根治性前列腺切除（da Vinci 5）",
+            "https://www.mater.org.au/about-us/news/mater-news/2026/december/australia-first-public-robotic-surgery-at-mater-springfield"
+          ],
+          [
+            "原厂产品与控制台视频 · da Vinci 5 当前代际",
             "https://www.intuitive.com/en-us/about-us/newsroom/press-resources"
           ]
         ]
-      }
+      },
+      "imageCaptions": [
+        "da Vinci 5 患者推车、视觉台与术者控制台实物。原厂媒体素材保持原图，不作裁切或内容修改。Copyright © 2024–2026 Intuitive Surgical Operations, Inc.",
+        "da Vinci 5 术者控制台实物及可调人体工学界面。原厂媒体素材保持原图，不作裁切或内容修改。Copyright © 2024–2026 Intuitive Surgical Operations, Inc.",
+        "da Vinci 5 系统组件实物。原厂媒体素材保持原图，不作裁切或内容修改。Copyright © 2024–2026 Intuitive Surgical Operations, Inc."
+      ],
+      "imageLicenses": [
+        {
+          "label": "Intuitive Press Resources Terms · 新闻与教育用途、不得修改",
+          "url": "https://www.intuitive.com/en-us/about-us/newsroom/press-resources#press-resources-terms-of-use"
+        },
+        {
+          "label": "Intuitive Press Resources Terms · 新闻与教育用途、不得修改",
+          "url": "https://www.intuitive.com/en-us/about-us/newsroom/press-resources#press-resources-terms-of-use"
+        },
+        {
+          "label": "Intuitive Press Resources Terms · 新闻与教育用途、不得修改",
+          "url": "https://www.intuitive.com/en-us/about-us/newsroom/press-resources#press-resources-terms-of-use"
+        }
+      ],
+      "releaseDate": "2024-03-14",
+      "releaseEvent": "美国小范围客户初始供应（厂商与 FDA 许可同日宣布；分阶段导入）"
     },
     {
       "id": "rone",
