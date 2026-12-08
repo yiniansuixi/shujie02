@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "products": [
     {
       "id": "mira-mini-ras",
@@ -243,6 +243,127 @@
       ],
       "releaseDate": "2026-12-03",
       "releaseEvent": "美国商业上市 / UCI Health 首批商业病例"
+    },
+    {
+      "id": "davinci-si",
+      "name": "da Vinci Si",
+      "brand": "Intuitive Surgical",
+      "country": "美国",
+      "dept": "泌尿外科",
+      "departments": [
+        "泌尿外科",
+        "普外科",
+        "妇科"
+      ],
+      "sub": [
+        "多孔腹腔镜",
+        "前列腺切除",
+        "肾切除",
+        "结直肠"
+      ],
+      "date": "2026-12-02",
+      "event": "地区首批公开报道病例 · 牙买加（非新品发布）",
+      "kind": "手术机器人",
+      "toolType": "机器人平台",
+      "status": "已落地",
+      "principle": "术者坐在沉浸式控制台，通过主控手柄和脚踏主从操控患者车上的内镜臂与三条器械臂；系统把手部运动映射为 EndoWrist 腕式器械动作，并提供运动缩放、震颤滤除和最高约 10 倍放大的 3D HD 视野。视觉车负责图像、能量及外围设备连接，机器人不自主决定或执行手术。",
+      "pain": "针对传统腹腔镜二维视野、直杆器械自由度受限、手眼轴线不一致和复杂缝合学习门槛；可选双控制台也让带教术者与受训术者在同一病例中交接控制。其代价是患者车体积和多臂碰撞管理要求较高，对接后如需移动手术台必须先解除对接；该代际没有力反馈，床旁助手、换械及应急转换能力仍不可替代。",
+      "desc": "2009 年商业发布的第三代多孔 da Vinci 平台。2026 年 11 月，牙买加 Andrews Memorial Hospital 使用四臂 da Vinci Si 完成该国首批公开报道的5例机器人辅助手术；这是旧代际平台在新地区的临床落地，不是新品发布或新的监管获批。",
+      "detail": "美国 FDA 于 2009-02-18 对 IS3000 型 da Vinci Si 作出 K081137 510(k) 实质等同决定，Intuitive 于 2009-04-02宣布产品上市。Si 的关键代际变化包括增强 3D HD、简化界面、数字手术室扩展能力、可选双控制台和可调人体工学设置。牙买加的首批公开报道病例实际实施于 2026-11-15 至 19 日，包括4例根治性前列腺切除和1例肾癌肾切除；院方/教会机构于 12 月 2 日公开报道。报道未给出手术时间、失血、切缘、并发症或随访，患者次日行走等陈述只能作为个体体验，不能用于比较疗效。不同国家、术式与仍在用设备的注册、维护和耗材状态需分别核对。",
+      "features": [
+        "四臂患者车",
+        "EndoWrist 腕式器械",
+        "3D HD 放大视野",
+        "运动缩放与震颤滤除",
+        "可选双控制台",
+        "数字手术室扩展"
+      ],
+      "images": [
+        "assets/products/davinci-si-intraop.jpg"
+      ],
+      "source": "https://interamerica.org/2026/12/jamaica-marks-historic-first-with-robotic-surgeries-at-andrews-memorial-hospital/",
+      "feedback": [
+        {
+          "angle": "地区落地 / Andrews Memorial Hospital",
+          "tone": "牙买加首批公开报道病例",
+          "text": "院方相关机构报道，2026-11-15 至 19 日共完成5例：4例根治性前列腺切除和1例肾癌肾切除。主刀完成超过100小时专项控制台训练，并由国际机器人外科医生、床旁外科助手、机器人专科护士、麻醉和本地护理团队协作。该报道能证明部署和实际使用，不能证明相对疗效。",
+          "url": "https://interamerica.org/2026/12/jamaica-marks-historic-first-with-robotic-surgeries-at-andrews-memorial-hospital/"
+        },
+        {
+          "angle": "监管 / 美国 FDA",
+          "tone": "历史获批，不是2026年新许可",
+          "text": "FDA K081137 显示 IS3000 型 da Vinci Si 于 2009-02-18获得 510(k) 实质等同决定，评审专业为胃肠/泌尿。牙买加病例报道不等于美国或牙买加新增适用范围，具体术式仍须按当地标签和医院资质核对。",
+          "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K081137"
+        },
+        {
+          "angle": "产品设计 / 双控制台与界面",
+          "tone": "解决带教和操作体验问题",
+          "text": "原厂将增强 3D HD、简化界面、可调控制台人体工学和可选双控制台列为 Si 的代际改进。双控制台允许带教者与受训者共享或交接器械控制，SAGES 的 Si 机器人直肠切除教学病例展示了这种指导模式；但这些设计陈述本身不构成患者结局优效证据。",
+          "url": "https://isrg.intuitive.com/news-releases/news-release-details/intuitive-surgical-announces-new-da-vincir-sitm-surgical-system"
+        },
+        {
+          "angle": "流程与人因 / 原厂手册",
+          "tone": "床旁团队负担仍显著",
+          "text": "Si 需要患者准备、孔位规划、患者车摆位、逐臂铺单与套管对接，并持续管理体外臂间空间。原厂手册警告：套管与机械臂对接后不得移动手术台；必须移动时先解除对接、调整后再对接。这一限制解释了后续 Xi 等平台围绕多象限触达和台面运动继续改进的设计方向。",
+          "url": "https://imda.moh.gov.vn/documents/10182/70198908/upload_00000931_1751507807150.pdf?fileId=70202149&version=1.0#page=125"
+        },
+        {
+          "angle": "证据质量 / 编辑核查",
+          "tone": "病例报道，非比较研究",
+          "text": "牙买加资料只有5例且来自医院相关传播渠道，没有预设终点、独立核验、完整围术期指标或长期随访；两名患者的早期活动与满意度属于个体反馈。不能据此比较开放、腹腔镜、其他机器人平台，亦不能推断成本、学习曲线或肿瘤学结局。",
+          "url": "https://adventistreview.org/articles/adventist-hospital-performs-jamaicas-first-reported-da-vinci-robotic-surgeries"
+        }
+      ],
+      "imageSources": [
+        "https://commons.wikimedia.org/wiki/File:DaVinci-robotic-Si-surgical-platform-port-placement.jpg"
+      ],
+      "workflow": {
+        "title": "da Vinci Si 辅助根治性前列腺切除（四臂 Si 代际）",
+        "note": "以牙买加首批病例中的主要术式为代表。控制台术者负责镜头、解剖、止血和吻合决策，机器人仅复制术者输入；床旁外科助手、机器人专科护士、麻醉与巡回团队负责入路、患者车、换械、吸引、标本和故障/转换响应。Si 不需要影像—患者配准。",
+        "steps": [
+          [
+            "准备与规划",
+            "术者确认分期、切除与神经保留策略，规划患者体位、镜头孔、三条器械臂及助手孔。麻醉和护理团队完成防压伤固定、能量与备用腹腔镜器械检查；主刀和床旁团队按 Si 型号完成资质与角色分工。"
+          ],
+          [
+            "建孔、患者车对接与校验",
+            "床旁团队建立气腹和多孔入路，按目标解剖方向将患者车推进床旁，逐臂连接套管、装入 3D 内镜和 EndoWrist 器械，并检查体外碰撞、远心点、器械全程可见及麻醉通道。对接后若需改变手术台位置，必须先解除对接再移动。"
+          ],
+          [
+            "平台辅助执行与床旁协作",
+            "控制台术者主从操控镜头及三条器械臂，完成盆腔暴露、膀胱颈和前列腺周围解剖、血管神经束处理及尿道膀胱吻合。机器人不自主动作；床旁助手经助手孔吸引、牵引、置夹和递送缝线，专科护士换械并监控臂间干涉，带教者可通过第二控制台交接控制。"
+          ],
+          [
+            "复核、解除对接与结束",
+            "术者复核止血、吻合完整性、邻近结构和标本；床旁团队退出器械、解除套管与机械臂连接、撤离患者车并完成标本取出、引流和切口关闭。发生器械碰撞、系统故障、出血或解剖不可控时，由术者决定暂停、重新对接或转常规腹腔镜/开放手术。"
+          ]
+        ],
+        "links": [
+          [
+            "医院相关机构实际病例报道 · 牙买加首批5例（四臂 da Vinci Si）",
+            "https://interamerica.org/2026/12/jamaica-marks-historic-first-with-robotic-surgeries-at-andrews-memorial-hospital/"
+          ],
+          [
+            "SAGES 实际术式教学视频 · 双控制台机器人直肠切除（da Vinci Si）",
+            "https://www.sages.org/video/resident-education-in-robotic-surgery-bridging-the-gap-with-surgical-robot-in-robotic-proctectomy/"
+          ],
+          [
+            "SAGES 教学视频 · Si 与 Xi 右半结肠切除摆位和对接比较",
+            "https://www.sages.org/video/robotic-right-colectomy-set-up-with-si-and-xi-systems-tips-tricks/"
+          ]
+        ]
+      },
+      "imageCaptions": [
+        "da Vinci Si 在真实手术中的侧向对接与多臂床旁布局，来自开放获取的远端输尿管重建论文；下载原图，未裁剪或改变画面内容。"
+      ],
+      "imageLicenses": [
+        {
+          "label": "CC BY 4.0 · Rick C. Slater 等",
+          "url": "https://commons.wikimedia.org/wiki/File:DaVinci-robotic-Si-surgical-platform-port-placement.jpg#Licensing"
+        }
+      ],
+      "releaseDate": "2009-04-02",
+      "releaseEvent": "Intuitive 原厂宣布 da Vinci Si 商业发布"
     },
     {
       "id": "ottava",
