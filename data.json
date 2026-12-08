@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "products": [
     {
       "id": "mira-mini-ras",
@@ -5441,6 +5441,50 @@
   ],
   "catalogNote": "收录机器人平台、明确代际/应用及智能辅助工具；持续扩充，非全球穷尽清单。按记录节点从新到旧；月份/年份保持原始精度。同平台不同应用单列，不等于独立硬件数量。",
   "design": [
+    {
+      "id": "design-arctics-ar-docking-training",
+      "title": "把 AR 指引叠加到机械臂上，新手能否独立完成对接训练？",
+      "date": "2026-12-04",
+      "tag": "可用性验证",
+      "status": "随机可行性试验",
+      "desc": "HoloLens 2 把机械臂编号、按钮、移动方向、步骤文字和完成状态直接叠加到 da Vinci Xi 实机上，用检查点、语音和即时正误反馈替代一对一现场讲解；42 名机器人床旁操作新手完成随机比较。",
+      "detail": "Shakir 等，Surgical Endoscopy，2026 年 12 月 4 日在线发表；单中心、平行组随机可行性试验，ARCTIC 软件由 Intuitive 提供但研究无厂商资金支持。",
+      "analysis": {
+        "highlight": "要解决的问题是机器人铺单和对接培训依赖熟练培训师、固定课程地点和差旅，且口头教学难以保证每位学习者获得相同顺序与反馈。ARCTIC 让学习者佩戴透视式头显，在真实 Xi 患者车和模拟腹部模型旁操作：三维箭头指示机械臂移动方向，编号和按钮高亮说明下一动作，音频与实时系统数据判断成功或错误；检查点未完成就不能进入下一步。这样把“看说明—找部件—做动作—确认结果”放在同一视野内，允许按个人节奏暂停和继续。",
+        "evidence": "42 名无既往机器人对接经验的住院医师和主治医师随机分为 AR 自学与一对一传统培训各21人，均完成约1小时训练及盲法评估。AR 组21次中2次（9.5%）需重启头显，均在2分钟内恢复；2人各出现1项中度不适，中位 ARSQ 为0/27。31项改良对接清单平均得分为74.2% 对64.4%，差9.8个百分点（95%CI 2.4–17.3，p=0.011）；AR训练中位时间48 对45分钟，但评估时间平均19.4 对21.0分钟。研究目标是可行性而非效能，样本小、单中心，传统组只有1名培训师，清单删去了系统知识、孔位和换械，也未测技能保持、真实临床迁移、成本或团队表现，因此不能宣称 AR 优于传统培训。",
+        "application": "产品设计上应保留可暂停的分步覆盖、部件级高亮、方向箭头、完成检查点和即时正误反馈，同时把头显重启、追踪漂移和眩晕作为可见的恢复路径。下一步验证应扩展到孔位规划、铺单、换械、患者车进出、急停和故障撤离，并让护士、技师和床旁助手参与；在多中心、多培训师条件下记录首次成功率、遗漏步骤、碰撞/近失误、求助次数、完成时间和认知负荷，设置数周后的保留测试及模拟异常场景。还需比较不同头围、眼镜佩戴、身高和环境光下的可视性、遮挡与舒适性，并进行设备折旧、维护和每名学习者成本分析。"
+      },
+      "source": "https://doi.org/10.1007/s00464-026-13557-z",
+      "figures": [
+        {
+          "url": "assets/research/arctics-training-room.jpg",
+          "caption": "ARCTICS 研究图5：受训者佩戴 HoloLens 2，在真实 da Vinci Xi 患者车、视觉车和模拟腹部模型旁进行自助式对接训练；原图未修改。",
+          "source": "https://link.springer.com/article/10.1007/s00464-026-13557-z/figures/5",
+          "license": {
+            "label": "CC BY 4.0",
+            "url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        },
+        {
+          "url": "assets/research/arctics-overlays.jpg",
+          "caption": "ARCTICS 研究图2：头显中的机械臂方向箭头、步骤文字和臂编号高亮，展示哪个界面元素对应哪个学习动作；原图未修改。",
+          "source": "https://link.springer.com/article/10.1007/s00464-026-13557-z/figures/2",
+          "license": {
+            "label": "CC BY 4.0",
+            "url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        },
+        {
+          "url": "assets/research/arctics-architecture.png",
+          "caption": "ARCTICS 研究图4：Xi 患者车与视觉车通过路由器向头显传递按钮、对接和目标定位状态，作为实时反馈的数据链；原图未修改。",
+          "source": "https://link.springer.com/article/10.1007/s00464-026-13557-z/figures/4",
+          "license": {
+            "label": "CC BY 4.0",
+            "url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      ]
+    },
     {
       "id": "design-ottava-table-integrated-workflow-forte",
       "title": "把机械臂集成进手术台，是否真的减少工作流中断？",
