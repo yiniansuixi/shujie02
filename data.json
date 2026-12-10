@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "products": [
     {
       "id": "mira-mini-ras",
@@ -5441,6 +5441,62 @@
   ],
   "catalogNote": "收录机器人平台、明确代际/应用及智能辅助工具；持续扩充，非全球穷尽清单。按记录节点从新到旧；月份/年份保持原始精度。同平台不同应用单列，不等于独立硬件数量。",
   "design": [
+    {
+      "id": "design-dv5-hernia-force-feedback-cohort",
+      "title": "力反馈档位越高，疝修补中的器械受力就越低吗？",
+      "date": "2026-12-09",
+      "tag": "交互与力反馈",
+      "status": "多中心回顾性队列",
+      "desc": "da Vinci 5 器械尖端传感器把受力传回主手控制器；美国 3,387 台真实疝修补病例显示，反馈档位升高与中位受力及高受力时间下降相关，但尚未证明组织损伤或临床结局改善。",
+      "detail": "Preston 等，Surgical Endoscopy，2026 年 12 月 9 日在线发表；覆盖 428 名术者的 3,387 台美国疝修补手术，厂商提供非现金研究支持，多名作者为 Intuitive 员工、顾问或持股者。",
+      "analysis": {
+        "highlight": "要解决的问题是传统机器人平台主要靠画面中的组织形变判断牵拉和夹持力度，术者难以在不同器械、组织与任务间稳定控制受力。da Vinci 5 在相容器械尖端测量力，并通过主手控制器提供关闭、低、中、高四档反馈。研究提示界面不能只显示一个通用的‘安全力’：腹壁疝、腹股沟疝和食管裂孔疝的任务不同，Cadiere 钳、双极钳和持针器的受力分布也不同，反馈档位应与任务、器械及术者偏好一起验证。",
+        "evidence": "研究回顾 2024-03-29 至 2025-08-31 的 3,387 台手术，其中腹股沟疝 1,395 台、腹壁疝 1,010 台、食管裂孔疝 982 台，由 428 名主刀完成。关闭、低、中、高档的中位受力分别为 2.21、2.04、1.91、1.78 N；受力超过 6.5 N 的时间占比分别为 10.93%、4.34%、1.76%、1.40%，组间差异均 p<0.001。多变量模型相对关闭档估计低、中、高档受力分别下降 6.97%、12.86%、16.53%。但档位由术者自选而非随机，早期使用者以高经验术者为主，部分器械因样本少被排除，系统记录只分析病例/器械/档位层面的平均、中位和峰值，且没有把力变化与组织损伤、疼痛、并发症或复发联系起来，因此只能说明相关性，不能证明反馈造成临床获益。",
+        "application": "设计验证应按牵拉、分离、缝合和网片定位等任务建立器械—组织组合，而不是给所有动作设置同一阈值。比较四档反馈时同步记录峰值、超过阈值的持续时间、任务质量、视线转移、主手疲劳、反馈过强导致的抵抗感及术者主动改档原因；用随机交叉任务减少术者自选偏差。临床阶段应把力曲线与术中视频事件对齐，并预先定义组织损伤、术后疼痛、住院、并发症和复发指标，验证‘受力更低’是否真的转化为更好的结果。还应在故障或反馈关闭情景中测试术者能否靠视觉线索平稳接续。"
+      },
+      "source": "https://doi.org/10.1007/s00464-026-13479-w",
+      "figures": [
+        {
+          "url": "assets/products/dv5-1.jpg",
+          "caption": "da Vinci 5 患者推车、视觉台与术者控制台实物；对应研究所用平台。原厂媒体素材保持原图，不作裁切或内容修改。",
+          "source": "https://www.intuitive.com/en-us/about-us/newsroom/press-resources",
+          "license": {
+            "label": "Intuitive Press Resources Terms · 新闻与教育用途、不得修改",
+            "url": "https://www.intuitive.com/en-us/about-us/newsroom/press-resources#press-resources-terms-of-use"
+          }
+        },
+        {
+          "url": "assets/products/dv5-2.jpg",
+          "caption": "da Vinci 5 术者控制台实物及可调人机界面；力反馈经主手控制器传给术者。原厂媒体素材保持原图，不作裁切或内容修改。",
+          "source": "https://www.intuitive.com/en-us/about-us/newsroom/press-resources",
+          "license": {
+            "label": "Intuitive Press Resources Terms · 新闻与教育用途、不得修改",
+            "url": "https://www.intuitive.com/en-us/about-us/newsroom/press-resources#press-resources-terms-of-use"
+          }
+        }
+      ],
+      "chart": {
+        "title": "疝修补病例中不同力反馈档位的中位受力（N）",
+        "bars": [
+          [
+            "关闭",
+            2.21
+          ],
+          [
+            "低",
+            2.04
+          ],
+          [
+            "中",
+            1.91
+          ],
+          [
+            "高",
+            1.78
+          ]
+        ]
+      }
+    },
     {
       "id": "design-arctics-ar-docking-training",
       "title": "把 AR 指引叠加到机械臂上，新手能否独立完成对接训练？",
