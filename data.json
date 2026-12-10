@@ -5171,6 +5171,16 @@
   ],
   "tech": [
     {
+      "id": "t-ras-cyber-resilience-20261211",
+      "title": "手术机器人网络安全：通信中断与关键功能韧性",
+      "date": "2026-12-11",
+      "tag": "网络安全与系统韧性",
+      "status": "FDA最终指南与机器人专项草案",
+      "desc": "2026年FDA医疗器械网络安全最终指南建议明确通信中断时各组件独立维持功能的能力，并保护关键功能及数据。",
+      "detail": "FDA 2026年2月最终指南附录1 G节讨论网络中断、带宽拥塞及抖动下的韧性与恢复。机器人专项上市前申报草案第26页进一步建议评估正常运行、维护及部署前连接的网络组件和兼容设备。两份文件的法律状态不同，专项草案并非实施要求。专项草案：https://www.hhs.gov/guidance/sites/default/files/hhs-guidance-documents/FDA/robotically-assisted-surgical-devices.pdf#page=26",
+      "source": "https://www.hhs.gov/guidance/sites/default/files/hhs-guidance-documents/FDA/Premarket-Cybersecurity-Guidance-2026.pdf#page=49"
+    },
+    {
       "id": "t-fda-table-mounted-mini-ras-classification",
       "title": "小型机器人写进 21 CFR：FDA 要求把培训、人因和术后监测一起验证",
       "date": "2026-12-04",
